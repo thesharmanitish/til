@@ -376,6 +376,8 @@ cat /var/log/secure | grep -e 'pam_unix' -e 'user root' -e 'Accepted publickey' 
 ```
 
 
+## -h
+
 ## Binary search Tree trivial problems
 
 First thing first, here is the code:
@@ -847,8 +849,6 @@ Reference
     Binary Search 101 The-Ultimate-Binary-Search-Handbook - LeetCode
     ugly-number-iii Binary Search with picture & Binary Search Template - LeetCode
 
-
-## -h
 
 ## Programs for competitive programming
 
@@ -5368,132 +5368,6 @@ result = 4+1 = 5
 
 
 
-https://leetcode.com/discuss/interview-question/460599/Blind-75-LeetCode-Questions 
-## Array
-
-- [x] [Two Sum](https://leetcode.com/problems/two-sum/)
-- [x] [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
-- [x] [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)
-- [x] [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
-- [x] [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)
-- [x] [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/)
-- [x] [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
-- [x] [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/)
-- [x] [3Sum](https://leetcode.com/problems/3sum/)
-- [x] [Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
-
----
-
-## Binary
-
-- [ ] [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/)
-- [ ] [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/)
-- [ ] [Counting Bits](https://leetcode.com/problems/counting-bits/)
-- [ ] [Missing Number](https://leetcode.com/problems/missing-number/)
-- [ ] [Reverse Bits](https://leetcode.com/problems/reverse-bits/)
-
----
-
-## Dynamic Programming
-
-- [ ] [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/)
-- [ ] [Coin Change](https://leetcode.com/problems/coin-change/)
-- [ ] [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/)
-- [ ] [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/)
-- [ ] [Word Break Problem](https://leetcode.com/problems/word-break/)
-- [ ] [Combination Sum](https://leetcode.com/problems/combination-sum-iv/)
-- [ ] [House Robber](https://leetcode.com/problems/house-robber/)
-- [ ] [House Robber II](https://leetcode.com/problems/house-robber-ii/)
-- [ ] [Decode Ways](https://leetcode.com/problems/decode-ways/)
-- [ ] [Unique Paths](https://leetcode.com/problems/unique-paths/)
-- [ ] [Jump Game](https://leetcode.com/problems/jump-game/)
-
----
-
-## Graph
-
-- [ ] [Clone Graph](https://leetcode.com/problems/clone-graph/)
-- [ ] [Course Schedule](https://leetcode.com/problems/course-schedule/)
-- [ ] [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/)
-- [ ] [Number of Islands](https://leetcode.com/problems/number-of-islands/)
-- [ ] [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)
-- [ ] [Alien Dictionary (Leetcode Premium)](https://leetcode.com/problems/alien-dictionary/)
-- [ ] [Graph Valid Tree (Leetcode Premium)](https://leetcode.com/problems/graph-valid-tree/)
-- [ ] [Number of Connected Components in an Undirected Graph (Leetcode Premium)](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/)
-
----
-
-## Interval
-
-- [ ] [Insert Interval](https://leetcode.com/problems/insert-interval/)
-- [ ] [Merge Intervals](https://leetcode.com/problems/merge-intervals/)
-- [ ] [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/)
-- [ ] [Meeting Rooms (Leetcode Premium)](https://leetcode.com/problems/meeting-rooms/)
-- [ ] [Meeting Rooms II (Leetcode Premium)](https://leetcode.com/problems/meeting-rooms-ii/)
-
----
-
-## Linked List
-
-- [x] [Reverse a Linked List](https://leetcode.com/problems/reverse-linked-list/)
-- [x] [Detect Cycle in a Linked List](https://leetcode.com/problems/linked-list-cycle/)
-- [x] [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)
-- [x] [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/)
-- [x] [Remove Nth Node From End Of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)
-- [x] [Reorder List](https://leetcode.com/problems/reorder-list/)
-
----
-
-## Matrix
-
-- [ ] [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/)
-- [ ] [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)
-- [ ] [Rotate Image](https://leetcode.com/problems/rotate-image/)
-- [ ] [Word Search](https://leetcode.com/problems/word-search/)
-
----
-
-## String
-
-- [ ] [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
-- [ ] [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)
-- [ ] [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/)
-- [ ] [Valid Anagram](https://leetcode.com/problems/valid-anagram/)
-- [ ] [Group Anagrams](https://leetcode.com/problems/group-anagrams/)
-- [ ] [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)
-- [ ] [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
-- [ ] [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)
-- [ ] [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/)
-- [ ] [Encode and Decode Strings (Leetcode Premium)](https://leetcode.com/problems/encode-and-decode-strings/)
-
----
-
-## Tree
-- [x] [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
-- [x] [Same Tree](https://leetcode.com/problems/same-tree/)
-- [x] [Invert/Flip Binary Tree](https://leetcode.com/problems/invert-binary-tree/)
-- [ ] [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/)
-- [x] [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/)
-- [ ] [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)
-- [x] [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/)
-- [ ] [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)
-- [ ] [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)
-- [ ] [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)
-- [ ] [Lowest Common Ancestor of BST](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/)
-- [ ] [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/)
-- [ ] [Add and Search Word](https://leetcode.com/problems/add-and-search-word-data-structure-design/)
-- [ ] [Word Search II](https://leetcode.com/problems/word-search-ii/)
-
----
-
-## Heap
-
-- [ ] [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/)
-- [ ] [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
-- [ ] [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/)
-
-## Important Link:
-[14 Patterns to Ace Any Coding Interview Question](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
 Facebook | System Design | A web crawler that will crawl Wikipedia
 
 We need to deploy the same software on each node. We have 10,000 nodes, the software can know about all the nodes. We have to minimize communication and make sure each node does equal amount of work.
@@ -5822,666 +5696,6 @@ Actually the core component in facebook design is handling the friends list and 
     Also for timeline generation , If asynchronous queue can be used for pushing post to friends list since user can see notification immediately about his post but it is okay if system takes time to propagate post to a friends list.
     Also the caching criteria like instead of caching highly popular user and its homepage(Which will be needed frequently only if user logins frequently), I would like to cache 10% of the popular posts since it will be seen by many users.(Using LRU policy for cache eviction).
 
-
-
-
-1. Phone Screen:
-
-    https://leetcode.com/problems/find-all-anagrams-in-a-string/
-    A string / array problem involving distinct characters and window
-    https://leetcode.com/problems/shortest-bridge/
-    https://leetcode.com/problems/partition-equal-subset-sum/
-    https://leetcode.com/problems/valid-palindrome-ii/
-    https://leetcode.com/problems/kth-smallest-element-in-a-bst/
-    You are given a mn grid. You are asked to generate k mines on this grid randomly. Each cell should have equal probability of k / mn of being chosen. Your algorithm should run in O(m) time.
-    https://leetcode.com/problems/continuous-subarray-sum/
-    (Given a list of positive numbers and a target integer k, write a function to check if the array has a continuous subarray which sums to k.)
-    https://leetcode.com/problems/verifying-an-alien-dictionary/
-    https://leetcode.com/problems/alien-dictionary/
-    https://leetcode.com/problems/course-schedule/
-    https://leetcode.com/problems/interval-list-intersections/
-    https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/
-    https://leetcode.com/problems/plus-one/
-    https://www.***.org/find-index-maximum-occurring-element-equal-probability/***
-    https://leetcode.com/problems/range-sum-of-bst/
-    Similar strings ("face", "eacf") returns true if only 2 positions in the strings are swapped. Here 'f' and 'e' are swapped in the example.
-    https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph
-    https://leetcode.com/problems/add-binary/
-    Given two binary search trees how do we merge everything so it prints inorder. The answer I gave was to run inorder on both trees and use "merge" from merge-sort.
-    https://leetcode.com/problems/valid-palindrome
-    https://leetcode.com/problems/add-strings
-    https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
-    https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree
-    https://leetcode.com/problems/smallest-subtree-with-all-the-deepest-nodes/
-    https://leetcode.com/problems/binary-tree-paths
-    https://leetcode.com/problems/minimum-window-substring
-    How to remove duplicates from a list
-    https://leetcode.com/problems/maximum-subarray
-    https://leetcode.com/problems/valid-parentheses
-    https://leetcode.com/problems/merge-intervals
-    https://leetcode.com/problems/task-scheduler/
-    https://leetcode.com/problems/clone-graph/
-
-2. Coding Round 1:
-
-    https://leetcode.com/problems/insert-interval/
-    https://leetcode.com/problems/convert-a-number-to-hexadecimal/
-    https://leetcode.com/problems/rotate-array/
-    https://leetcode.com/problems/k-closest-points-to-origin/
-    https://leetcode.com/discuss/interview-question/124759/
-    https://leetcode.com/problems/product-of-array-except-self
-    https://leetcode.com/problems/find-all-anagrams-in-a-string/
-    https://leetcode.com/problems/minimum-window-substring/
-    https://leetcode.com/problems/closest-binary-search-tree-value/
-    https://leetcode.com/problems/insert-delete-getrandom-o1/
-    https://leetcode.com/problems/fraction-to-recurring-decimal/
-    https://leetcode.com/problems/powx-n
-    https://leetcode.com/problems/subarray-sum-equals-k
-    https://leetcode.com/problems/best-time-to-buy-and-sell-stock
-    https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii
-    https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv
-    https://leetcode.com/problems/add-and-search-word-data-structure-design
-    https://leetcode.com/problems/sudoku-solver/
-    https://leetcode.com/discuss/interview-question/338948/Facebook-or-Onsite-or-Schedule-of-Tasks
-    https://leetcode.com/problems/binary-tree-maximum-path-sum
-    https://leetcode.com/problems/maximum-subarray
-    https://leetcode.com/problems/move-zeroes
-    https://leetcode.com/problems/valid-number
-    https://leetcode.com/problems/first-bad-version/
-
-3. Coding Round 2:
-
-    https://leetcode.com/problems/valid-number/
-    You have an API to check if is it possible to move left, right, up, down and one more method to check if current position is the last one. Find the shortest way to the last position. You don't have any data structure - only API.
-    https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
-    https://leetcode.com/problems/group-shifted-strings/
-    https://leetcode.com/problems/task-scheduler/
-    Calculate tax if Salary and Tax Brackets are given as list in the form
-    [ [10000, 0.3],[20000, 0.2], [30000, 0.1], [null, .1]]
-    null being rest of the salary
-    Is there a way to reach (0,0) from a mXn matrix to (m-1,n-1) position and give the path.
-    https://leetcode.com/problems/simplify-path/
-    n-ary Tree with each node having a boolean flag. Traverse all the nodes with only boolean flag = True. Return the total distance traveled from root to all those nodes.
-    https://leetcode.com/problems/product-of-array-except-self/
-    https://leetcode.com/discuss/interview-question/432086/Facebook-or-Phone-Screen-or-Task-Scheduler/394783
-    https://leetcode.com/problems/find-all-anagrams-in-a-string
-    https://leetcode.com/problems/is-graph-bipartite
-    https://leetcode.com/problems/merge-sorted-array
-    https://leetcode.com/problems/maximum-subarray
-    https://leetcode.com/problems/serialize-and-deserialize-binary-tree
-    https://leetcode.com/problems/remove-invalid-parentheses/
-    https://leetcode.com/problems/subarray-sum-equals-k/
-    https://leetcode.com/problems/binary-tree-level-order-traversal/
-    https://leetcode.com/problems/longest-increasing-path-in-a-matrix/
-    https://leetcode.com/problems/custom-sort-string
-    https://leetcode.com/problems/read-n-characters-given-read4
-    https://leetcode.com/problems/remove-invalid-parentheses
-    https://leetcode.com/problems/palindrome-permutation
-    https://leetcode.com/problems/max-consecutive-ones-iii
-    https://leetcode.com/problems/range-sum-of-bst
-    https://leetcode.com/problems/exclusive-time-of-functions
-    https://leetcode.com/problems/search-in-rotated-sorted-array/
-    https://leetcode.com/problems/search-in-rotated-sorted-array-ii/
-
-4. Design:
-
-    Design Google search
-    Some question related to caching and balancing. Not exactly the "design twitter" type of question, but expect to talk about different components, latency, throughput, consistency and availability.
-    A remote server is not responding. Debug the issue. Needed to cover entire TCP/IP stack(fragmentation/icmp/etc) + machine metrics (vmstat,iostat,strace etc). Describe virtual memory in terms of demand paging.
-    2 machines are connected, suddenly 1 machine is responding slowly. Why ?
-    We had a good discussion in which we discussed everything under the sun, from NFS being bad to Networking being wrong to Kernel running out of resources(buffer-cache/inodes/virtual memory). Interviewer was interested to know the commands that i would use (strace, lsof, readlink, cat /proc/pid etc).
-    Copy some resource from N sources to M sinks. where N could be < 10 and M could be 10k/Millions etc.
-    Design File Storage System. Like Dropbox, Google Drive
-    Not any fancy one like design Twitter or Uber. More on scheduling service side and i designed using SQL appraoch. Discussed concuurency issues, Table schemas, composite keys etc.
-    Design recommendation of celebrities to user on Instagram
-    Design search for Twitter
-    Design a Content publishing site with privacy restrictions.
-    System Design of Uber. He liked my design. He was really nice guy, i felt he was interested in my success.
-    Design a type ahead features for a website. We discussed various data structures, advantage /disadvantages. Lot of different cases, scenario to handle etc.
-    Design instagram client side.
-    Design a leetcode contest, leadership board system
-    Design Instagram
-    Design keyword search in FB Posts
-    There are music providers like spotify, apple music etc. Design a service for these providers to display top 10 songs played by each user. Was aked to write ER tables and API's.
-    Design a system like Hacker Rank for a programming contest and their ranking.
-
-5. Behavioral:
-
-    Work experience, past projects, standard "tell me about a time" questions, hypothetical scenario questions
-    Usual stuff around things that I am proud of/ projects that I regret etc
-    Tell me about your current role
-    Tell me about a projects you are proud of
-    Tell Me About A Time When You Had To Give Someone Difficult Feedback. How Did You Handle It?(What kind of feedback you give ?)
-    Tell me about a time when you had a conflict with a manage and how you resolved it
-    What's the most difficult/challenging problem you have had to solve?
-    Which environment is best to you to work ?
-    Tell about best decision in your life from childhood ? Decision that changed your life
-    On which topics you want improve? What are doing to impoving on that topics ? Did you try build project on that topics ?
-
-I compiled a list of facebook phone interview questions from this discuss section. Hope it helps!!
-
-https://leetcode.com/problems/product-of-array-except-self/
-
-https://leetcode.com/problems/leftmost-column-with-at-least-a-one/
-
-https://leetcode.com/problems/employee-free-time/
-
-https://www.*.org/lowest-common-ancestor-in-a-binary-tree-set-2-using-parent-pointer/
-
-https://leetcode.com/problems/subarray-sum-equals-k/
-
-https://leetcode.com/problems/copy-list-with-random-pointer/
-
-https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
-
-https://leetcode.com/problems/word-break-ii/
-
-Validate Single Binary Tree
-
-    https://leetcode.com/discuss/interview-question/347374/
-
-Task Scheduler
-
-    https://leetcode.com/discuss/interview-question/673575/Facebook-or-Phone-or-Task-Scheduler
-    https://leetcode.com/problems/task-scheduler/
-
-https://leetcode.com/problems/target-sum/
-
-https://leetcode.com/problems/generate-parentheses/
-
-https://leetcode.com/problems/nth-digit/
-
-https://leetcode.com/problems/insert-delete-getrandom-o1/
-
-https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/
-
-https://leetcode.com/problems/accounts-merge/
-
-https://leetcode.com/problems/valid-word-abbreviation/
-
-https://leetcode.com/problems/candy-crush/
-
-https://leetcode.com/problems/koko-eating-bananas/
-
-https://leetcode.com/problems/binary-tree-right-side-view/
-
-https://leetcode.com/problems/restore-ip-addresses/
-
-https://leetcode.com/problems/powx-n/
-
-https://leetcode.com/problems/russian-doll-envelopes/
-
-https://leetcode.com/problems/walls-and-gates/
-
-https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
-
-https://leetcode.com/problems/find-largest-value-in-each-tree-row/
-
-https://leetcode.com/problems/add-strings/
-
-https://leetcode.com/problems/combination-sum/
-
-https://leetcode.com/problems/maximum-swap/
-
-Dot Product of Sparse vectors
-https://leetcode.com/discuss/interview-question/124823/
-
-    Find an efficient way to represent a vector (1,1,1,1,1,1,22,2,2,2,2,2,2,2,3,4,4,5,6,6,7,7,7,8,8,8,9,9,9,99,9,,1,1,1,1,1,1,2,3,34,3,4,,3,3,3,3....)
-    Use the representation you come up with to compute dot product of two vectors
-        Ex: If you come up with MyDataStructure to represent a vector, then your function signature will be
-        int dotProduct(MyDataStructure vector1, MyDataStructure vector2)
-        // dot product of two vectors [1,2,3,4] and [5,6,7,8] is 1 * 5 + 2 * 6 + 3 * 7 + 4 * 8
-        Take advantage of your "efficient" representation to compute the dot product faster.
-
-https://leetcode.com/problems/random-pick-with-weight/
-
-Some questions are the closest that it can get to the actual question. Like Russian Doll envelopes or Task Scheduler.
-## PamazonInterview
-
-
-
-
-A copy of my personal incomplete list of questions I found on Amazon's Interview process from end of 2020 - 2021.
-Purposely very verbose so as to allow to find the original post (via google search).
-Feel free to comment missing questions so that I add them to the list.
-
-Onsite
-
-All Combined 2021 | SDE & New Grad
-
-Tips
-
-    I feel like to pass the onsite interview, you must demonstrate stong leadership principles and communication skills. The problems weren't too hard so I'm guessing they're looking to see if you can clearly explain your thought process.
-
-    I personally think I will not get the offer because from my experience you either have to get everything perfect or you will fail. For me I can only say 2/4 interviews went perfectly thus I probably will get rejected. Alas, I do have another final round interview this August so I have another chance.
-
-    One Leetcode Medium Question. Rather than the actual code, they were mostly interested in how I approach the problem and I had to speak aloud about my thought process in solving the problem. Heard back within 3 business days that they would like to extend the offer. If you practice Leetcode with full concentration then there is no reason not to clear the interviews at big companies. With regards to LP, if you have 2 scenarios which you can explain in detail for each of the LP principles, you are golden. All the best for everyone who is preparing.
-
-    Finally, one last piece of advice. Please, PLEASE, avoid remembering the exact questions, but rather focus on learning the actual patterns, data structures, and logic behind each exercise.
-
-    Experience -
-
-        Initial 20 minutes they will ask you LP questions only. Its not like they will ask just one or two questions on LP.
-
-        Next 20 minutes will be dedicated to coding. Links to coding platform will be shared. They wont be able to compile the code, but will see the way you are coding. One thing common in all rounds were they wanted me to write the code in OOD format. It was not like i just wrote the method and its done. They wanted me to write the object creation, function calls etc. I was not done with full implementation in round 1 and round 3, they stopped me like 2 minutes before 20 minutes are completed and asked me to write the OOD format for whole code.
-
-        NOTE - I was not able to complete full implementation but i explained the approach very well, step by step. Its okay to go back and forth sometimes, just tell them i am thinking out loud, i am making connections to find optimal way :)
-
-        3 Last five minutes were just if i have any questions for them.
-
-    Finally I would suggest anyone who is appearing for the Amazon technical interview to focus on proper naming of variables and code readability and reusabality aspects as well.
-
-Questions
-
-Old https://leetcode.com/discuss/interview-question/488887/amazon-final-interview-questions-sde1 Amazon Final Interview Questions | SDE1 - Google Docs
-
-    Number of Islands,
-
-    Level Order (and Zigzag) Tree Traversal,
-
-    Word Series (Word Ladder 1 & 2, Word Break 1 & 2, Word Search 1 & 2).
-
-    "parking lot" OOD question
-
-    Bloomberg | Software Engineering Intern | London | January 2020 [Offer] - LeetCode Discuss
-
-    Amazon Dublin Ireland | Onsite - SDE New Grad 2021 | Income Calculator - LeetCode Discuss
-
-    What are Design patterns? example and explanation? https://leetcode.com/discuss/interview-experience/1060893/amazon-sde-new-grad-2021-dublin-experience-offer
-
-    Round2 Onsite: This was a class design. In the beginning, there were 2 LP questions then he asked how a hash table is implemented as a starter and then asked to design a file system and implement search on the filesystem based on certain parameters (like file size creation date etc)
-
-    https://leetcode.com/discuss/interview-question/609070/Amazon-OOD-Design-Unix-File-Search-API
-
-    Round 3: Bar raiser Basically asked LP questions and asked to Design a task scheduler (in memory) and then implement a function that finds the time a certain task takes to complete (given that there exist tasks that have to be executed before it )
-
-    Round 4: Simple Number of islands question along with LP questions
-
-    1 OOP questions variant of UNIX command, Game of Life Question and Iterator Question.
-
-    Remove all duplicate numbers from a list.
-
-    https://leetcode.com/problems/min-stack/ However, it came with the constraint that we would be needing extra O(n) space. I was also asked to implement exception handling to deal with situations when you call pop() or getMin() on an empty stack.
-
-    First round: 2-3 behavioral questions followed by a coding question. The question was given a binary tree find a subtree within the binary tree that adds up to a certain target sum.
-
-    Second round: 2-3 behavoral questions followed by an OOD question. The question was a bit vague and I had a hard time understanding their english but essentially it was to design a wharehouse class that had certain constraints such that the particular wharehouse could only store certain products.
-
-    Fourth round: 2-3 behavioral questions. This was another coding round, which involved taking a string that say said "This sweater cost $40 dollars." The objective was to take that number and apply a 20% discount and return the string back with the updated price, i.e., "This sweater cost $32 dollars.".
-
-    This round was interesting since it was not any of the Leetcode questions. I was given certain conditions for a valid transaction and I had to write a function that will determine if the transaction is valid or not. The goal of this round was to see how I can write a maintainable and scalable code. For example, how can we add more conditions for a valid transaction and still not alter the main function very much. I had LP questions as part of this round also.
-
-    Find the count of a given sequence that appears in an array. There can be any amount of characters between the numbers of the sequence. ex 4,5,6,2 would have a count of 1.
-
-    sequence 4,6,2
-
-    array [ 3, 4, 4, 6, 7, 8 , 2, 6, 9, 2]
-
-    count of sequences: 6
-    https://leetcode.com/discuss/interview-question/437362/amazon-sde-count-of-sequences-within-an-array
-
-    2 LP´s and Medium exercise on Trie Structure (make sure you know how to use a Trie, the Explore section here has a really good card on it). Really similar to an Amazon tagged exercise.
-
-    2 LP´s, then started with an extremely simple exercise, and afterwards, the interviewer started adding complexity, to see how I adapted my solution so that it scaled. The interviewer was testing my knowledge on Object Oriented Design, which I use in my everyday work, but had not prepared for the interview. This was almost a disaster, my solution was far from good.
-
-    Course Schedule II -
-
-    Given huge database of sentences, write a class to find most frequently used words
-
-    Questions on data structures like array list, linked list, hash table, binary search tree. Differences between these data structures and when would you use which one. Inheritance and Composition.
-
-    Coding: Design a Tic Tac Toe Game
-
-    Given a graph and destination D, find shortest path between all nodes. Not given any graph implementation, and input is a list of edges ([1,2,3] = Node 1 to Node 2, distance 3). Had to implement my own adjacency list and "nodes" (Dijkstra's Algorithm)
-
-    Similar to this question, but exclude the combined word (ex. instead of [['car','super', 'supercar'], the answer is [['car','super'],)https://leetcode.com/discuss/interview-question/314550/amazon-onsite-interview-concatenated-words
-
-    https://leetcode.com/problems/copy-list-with-random-pointer/
-
-    https://leetcode.com/problems/longest-happy-prefix/
-
-    https://leetcode.com/problems/insert-interval/
-
-    Design a system to generate and apply coupons for e-commerce site based on product and its category.
-
-    https://leetcode.com/problems/lfu-cache/
-
-    Find the next value from the target node using BST
-
-    https://leetcode.com/problems/string-to-integer-atoi/
-
-    Longest common prefix among an array of strings - but the longest between any two (instead of the longest in all)
-
-    https://leetcode.com/problems/boundary-of-binary-tree/
-
-    https://leetcode.com/problems/integer-to-roman/
-
-    K most frequent items(item_id) in a stream. Input is a stream of (item_id,timestamp).
-
-    This I was able to easily solve using hashmap and min-heap
-
-    Then, Interviewer asked me to find frequent items in last hour given a timestamp.
-
-    For example, Given time 6:07 PM, Return k most frequent items from 5:07 PM to 6:07 PM.
-
-    Gave an answer using queue, hashmap and min-heap, Not an optimal answer, But it worked.
-
-    Three sum
-
-    Round 1 - 2 interviewers https://leetcode.com/discuss/interview-experience/1060893/Amazon-SDE-new-grad-2021-Dublin-Experience-or-Offer/854173
-
-        Implement queue using stack
-        Find loop in single linkedlist
-        find missing element in an array
-        Explain any sorting algorithm
-        Time and space complexity for the above problems
-        Difference similarity between list, linkedlist and array
-        Implementation of Hashmap
-        Difference between set, hashmap, list
-
-    Round 2 - 1 inerviewer
-
-        2 LP questions
-        What are Design patterns? example and explanation?
-        Best coding practices
-        https://leetcode.com/problems/integer-to-english-words/
-        Time complexity for the above problem
-
-    Round 3 - 1 interviewer
-
-        Print matrix spirally. Time and space complexity for the above problem
-
-    Given an array of large numbers and a number K, give an algorithm to search for a triplet whose sum is K. You can modify the array. You can print any triplet whose sum is K.
-
-    After basic introduction, the interviewer asked me questions about Hashmaps. such as time complexity and how to handle collisions. And he asked me how would I implement a structure to store contact informations(phones numbers, names and area codes). I think I did ok in this part, and the interviewer agreed with me on how I would use a hashmap to do so.
-
-    https://leetcode.com/problems/valid-parentheses/
-
-    Merge List + find Top K Elements , I solved this using a Heap to merge the Lists, and a later variation involved using BFS, basically the question was , Recommend a user features that are used by friends and friends of friends N - level deep. Given an api which can give you user's friends and friends most used features.
-
-    https://leetcode.com/problems/number-of-islands/
-
-    https://leetcode.com/problems/knight-probability-in-chessboard/
-
-    Given a positive integer N, and a starting point 1 one can perform any of the following 2 operations in one step: https://leetcode.com/discuss/interview-experience/906535/amazon-sde-i-bangalore-october-2020-offer
-
-        Add 1 to the number
-        Double the number
-
-    The task is to find the minimum number of steps to reach N (desired complexity O(log n)).
-
-    Given a set of N numbers (both positive and negative) sorted in increasing order with A[i] < A[j] for all i<j, find whether there exists an index i (i = 1 .. N) such that A[i] = i. If multiple answers are present return any one of them. (desired complexity O(log n)).
-
-    Give the design of an automated valet parking system with the following specifications:
-
-        There are 3 parking areas (each of different sizes) for 3 different vehicle sizes - small, medium and large.
-        Small one can accommodate only small vehicles, medium can accommodate small and medium vehicles and similarly for the large one.
-        Design a system which issues a parking ticket to a vehicle entering the lot with the optimal parking space allotted to it. For eg., if a medium vehicle arrives and both medium and large parking areas have vacant spaces, the vehicle should be allotted the medium slot.
-        Also design a syntax for the token ID which is generated when each vehicle enters the lot. The ID should be uniquely able to determine the details of the slot where the vehicle is parked for smooth parking and un-parking.
-        Provide the class design of the same.
-
-    Virtual Onsite Round 3 (Bar Raiser, Coding + CS Fundamentals)
-
-        Given a set of N integers find the kth largest contiguous subarray sum.
-        Questions on OS like describe the boot up process of OS.
-        Difference between caching, paging and buffering.
-        Difference between stack and heap memory, calloc and malloc, etc.
-        Things to keep in mind while designing a software product (scalability, memory leaks, deadlocks).
-
-    Design a restaurant table booking system with the following specifications:
-
-        The restaurant has X tables of size 2, Y tables of size 3 and Z tables of size 4.
-        There are 3 slots from 6:30 pm to 11 pm, each of 1.5 hrs.
-        Restaurant can take bookings upto 7 days in advance.
-        No two parties will share a table.
-        A pack of size N should always be assigned the largest table available.
-        Wastage of seats should be minimised.
-        Provide the database structure to support the above constraints (space should be optimised).
-        Provide an algorithm to allot table to an incoming reservation with the following specs:
-            Allot table(s) to a group of N people for the ith day and the jth slot.
-        Provide pseudo code for the algorithm stated above.
-
-    Search for smallest element in sorted rotated list
-
-    Tell me about a situation when you had a tight deadline and what are the sacrifices you made to achieve the deadline.
-
-    TTL LRU Cache.
-    https://leetcode.com/discuss/interview-question/284925/ttl-lru-cache
-
-    Tell me about a time you couldn't finish your task within the given deadline.
-
-    flatten a hierarchical linked list.
-
-    A variant of topological sort in a graph.
-
-    Find smallest +ve missing integer from given array without extra space.
-
-    (follow up : Array can contain both positive and negative numbers).
-
-    Ex : ar [1,9,8] output :2
-
-    You have locking suitcase system (the one in which there will be number codes). Find the minimum number of steps to reach from given number to target number. You can move any place digit at a time. (for n-digit codes, discuss complexity). Ex : start : 0-0-1Target : 1-0-0 min steps = 2 …..changing an xth place digit by b will be counted as b steps. follow -up...what if you are not allowed to use certain numbers(not digits but whole number )(given as array)Ex: [100,234,115]
-
-    Implement a custom collection class with add, remove and getRandomOperations in O(1) time
-
-    https://leetcode.com/discuss/interview-question/1586723/amazon-sde-3-interview-question
-
-    https://leetcode.com/discuss/interview-question/system-design/685338/microsoft-onsite-design-the-t9-predictive-text-algorithm-and-system (not sure)
-
-    https://kobejean.github.io/algorithms/2020/03/08/the-award-budget-cuts-problem/
-
-    Poker Cards Game
-
-    As we all know that poker cards have four suites: Spades, Hearts, Clubs and Diamonds with figures from 1 to 13.
-
-    Now you are given a set of poker cards, you can pick any one card as the first card. And except for the first card, you can only pick the card that has the same suit or figure with the previous one.
-
-    Return the max number of cards you can.
-
-    For example: [(H, 3), (H, 4), (S, 4), (D, 5), (D, 1)], it returns 3 as follows: (H,3)-->(H,4)-->(S,4)
-
-    https://leetcode.com/discuss/interview-question/1030942/Amazon-Onsite-Inteview-Poker-Cards-Game
-
-    Given a game board| B ||A | C | D||E | F | G ||H | I | J|Rules of movinga. you can not move to same row.b. you can not move in same column.Given a starting point and number of moves tell the number of possible options https://leetcode.com/discuss/interview-question/1170079/amazon-onsite-imdb-team
-
-    Given an array of integers(pos/neg) in sorted order, return an array of elements square in sorted order.
-
-    Given an array of wine prices, any given year you can sell a bottle of wine only from either of the ends. Bottle of wine increases every year. Find max profit after selling all.
-
-    Given a uni-directed graph with numbers find maximum root to leaf sum with using only internal data structure.
-
-    https://leetcode.com/problems/binary-tree-maximum-path-sum/
-
-    https://leetcode.com/problems/word-break/
-
-    Given a dictionary of words and a string, state if the string if broken into multiple words consists of dictionary words.
-
-    I explained him the standard solution using BFS which is O(n) time ans O(n) space.However, the interviewer was deeply interested with me solving the question via making a Graph and then solving it.
-
-    https://leetcode.com/discuss/interview-question/600412/Amazon-onsite
-
-    A very similar question to this , same concept of BFS will applyGiven a 2D grid, each cell is either a zombie 1 or a human 0. Zombies can turn adjacent (up/down/left/right) human beings into zombies every hour. Find out how many hours does it take to infect all humans?https://leetcode.com/discuss/interview-question/411357/ Amazon | OA 2019 | 🧟‍♀️ Zombie in Matrix - LeetCode Discuss
-
-    given a list of unique strings, if the last char at string A match first char at string B then you can append them together: good+dog -> goodog . Now return the longest possible string (length of concatenated String, not the string number). https://leetcode.com/discuss/interview-question/250623/Onsite-question-for-Amazon-String-concatenation(Updated)/246655
-
-    Convert BST to Doubly Linked List without deforming tree and without using extra space except used for creating List. So this shouldn’t be done inplace.Time and Space Complexity of my solutions -: O(n) & O(1) respectively
-
-    You are given a subarray which has only 0’s and 1’s , Maximise the subarray containing 1’s and in this you can only flip one 0 , tell the index of that 0Similar to thisfind-zeroes-to-be-flipped-so-that-number-of-consecutive-1s-is-maximizedon GFGTime and Space Complexity of my solutions -: O(n) & O(1) respectively
-
-    Given 2 large files say file1, file2 consisting of strings of customerid - find the unique customers present in those files. Basically unique words (ex. customer1, customer 3, customer5 and so on)!
-
-    My approach - Solved using HashSet but interviewer told it won't work as input is very large and Set would exceed Memory limit. I told maybe something like divide and conquer but wasn't able to come up with the actual solution.
-
-    For SDE I found Amazon mostly ask Graph Medium questions for example:
-
-    323. Number of Connected Components in an Undirected Graph
-
-    547. Number of Provinces
-
-    http://leetcode.com/problems/generate-parentheses
-
-    This Question I have not seen in any platform. So I will be giving the question description. We have been given a string with parenthesis and characters in between. The parenthesis can be invalid also if it's invalid we have to return -1 and if it's valid then we need to find the maximum depth of the brackets.For eg. let s = "((((X))(((Y)))))" Output will be 5 in this caseThe string can have characters in between the brackets and it can be without characters in between also. I gave him the approach and after the initial discussion, he told me to optimize the space for validity checking of the brackets. After more discussion, I came with an optimized approach and he told it to code it. I wrote the code along with the time and space complexity.
-
-    https://leetcode.com/discuss/interview-question/995825/amazon-onsite-sql-library
-
-    implement business logic for amazon products with friends. Writing a function like you would in a work style
-
-    for the given binary tree find the distance or number of hop required to move from one node to another.
-
-    https://leetcode.com/problems/frog-jump SDE 2
-
-    https://leetcode.com/problems/sliding-puzzle/ SDE 2
-
-    Write a program to print the sum of two roman numbers
-
-    https://leetcode.com/problems/best-time-to-buy-and-sell-stock If there is a tie, then return the minimum days to finish the transaction. Example: [1 2 3 1 3], we can buy at index 0 and sell at 2, the profit is 2. but we can also buy at index 3 and sell at 4 which only takes 2 days. So return [3, 4]
-
-    describe the differences between Set, Map, Array, List and which data structure should be used with different scenarios
-
-    https://leetcode.com/problems/k-similar-strings/
-
-    We are given a list of cars, and the direction of the road they are in. We need to find the order in which cars leave the intersection. The list of cars have the cars at the intersection in order. However, if two cars are in opposite direction, for example East/West or North/South, they can leave the intersection even though other cars arrived before it.
-
-    Given a list of inputs in the form of a string array, for example [["Item: Bread", "Id:1"], ["Item: Meat", "Id:3"], ["Item: Sauce", Id:2], ["Item: Bread", "Id:4"]], we need to arrange the input string in order and output the result. The interviewer said do not worry about parsing the string. I gave the solution of sorting based on Id and then getting the result. It was very unclear what the interviewer was expecting. Also, I made the mistake of having only screen, and the interviewer said he was nodding to my questions, and I was writing code in another window. This was a very uncomfortable interview.
-
-    Write an API for Linux find command. It was this exact question: https://leetcode.com/discuss/interview-question/369272/Amazon-or-Onsite-or-Linux-Find-Command
-
-        Medium OOD question. Very similar to linux find command question (https://leetcode.com/discuss/interview-question/369272/Amazon-or-Onsite-or-Linux-Find-Command) but for validation of purchases. If you are good at applying SOLID principles, this should be solvable. The question was in Java, I spent a couple of minutes to convert it to Python.
-
-    https://leetcode.com/problems/russian-doll-envelopes/
-
-    https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/
-
-    A variation of meeting rooms: https://leetcode.com/problems/meeting-rooms/Given a list of meeting rooms and a meeting reservation request. Find if the reservation request can be fulfilled or not.Follow up: What if the list of meeting rooms is sorted?Edit: I found a similar one here: https://leetcode.com/problems/my-calendar-i/
-
-    Coding: create stack with O(1) push, pop and min.
-
-    K most frequent items(item_id) in a stream. Input is a stream of (item_id,timestamp).
-
-    Then, Interviewer asked me to find frequent items in last hour given a timestamp.
-
-    For example, Given time 6:07 PM, Return k most frequent items from 5:07 PM to 6:07 PM.
-
-    Gave an answer using queue, hashmap and min-heap, Not an optimal answer, But it worked.
-
-    https://leetcode.com/problems/integer-to-roman/
-
-    https://leetcode.com/problems/reorder-data-in-log-files/
-
-    Design and implement a playlist of a user’s most recently played songs on Amazon music. It should support the following operations: getSong and addSong.
-
-    getSong – user should be able to search and get the song from the playlist if the song exists.
-
-    addSong – add the song into the playlist if the song is not already present.
-
-    Design a Parking Lot , Which takes assigns a ticket number a when car arrives and a vacant parking slot is available and rejects if not, Empty the parking slot when car departs. There were different types of cars and parking spots(small,medium and large).
-
-    https://leetcode.com/problems/longest-common-subsequence/
-
-    https://leetcode.com/problems/longest-consecutive-sequence/
-
-    https://leetcode.com/problems/trapping-rain-water/
-
-    Merge k sorted linked list & array. (Highly scalable solution was expected)
-
-    Implementaion of coin change variation of dynamic programming. -
-
-    https://leetcode.com/problems/design-in-memory-file-system/
-
-    https://leetcode.com/problems/copy-list-with-random-pointer/
-
-    https://leetcode.com/problems/product-of-array-except-self/
-
-    https://leetcode.com/problems/median-of-two-sorted-arrays/
-
-    https://leetcode.com/problems/rectangle-overlap/
-
-    https://leetcode.com/problems/design-tic-tac-toe/
-
-    https://leetcode.com/problems/longest-consecutive-sequence/solution/
-
-    https://leetcode.com/problems/concatenated-words/
-
-    https://leetcode.com/problems/word-search-ii/
-
-    https://leetcode.com/problems/making-file-names-unique/
-
-        Follow up question - Assume the tree as a Binary Search Tree & was asked to solve it.
-
-    https://leetcode.com/problems/find-all-anagrams-in-a-string/
-
-    Largest pair sum that is less than or equal to k in an array
-
-    https://leetcode.com/discuss/interview-question/369272/Amazon-or-Onsite-or-Linux-FindCommand
-
-    https://leetcode.com/problems/rotting-oranges/
-
-    https://leetcode.com/problems/all-paths-from-source-to-target/
-
-    https://leetcode.com/discuss/interview-question/algorithms/124715/amazon-is-cheese-reachable-in-the-maze
-
-    Implement operations for an AutoComplete feature. New Grad 2021
-
-        InsertWords(words) - Given a stream of words, store the words
-        CheckPrefix(prefix) - Returns if the prefix exists
-        SearchPrefix(prefix) Given a prefix string, return words starting with the prefix string.Eg: Insert Words {car, cart, carpool, bus, apple, cargo}SearchPrefix (car) -> car, cart, carpool, cargoFollow up questions – SearchPrefix() return in sorted order/ top k results
-
-    Isomorphic Strings New Grad 2021
-
-    Design Unix Find command - https://leetcode.com/discuss/interview-question/609070/Amazon-OOD-Design-Unix-File-Search-API New Grad 2021 Loading... (leetcode.com)
-
-    Design and implement a playlist of a user’s most recently played songs on Amazon music. It should support the following operations: getSong and addSong.
-
-    getSong – user should be able to search and get the song from the playlist if the song exists.
-
-    addSong – add the song into the playlist if the song is not already present.
-
-    In the logistic floor robots entered and exited, how many robot exist at any specific time. interviewer was not very specific about the question and I had to question a lot to understand and construct the problem statement.
-
-    https://leetcode.com/problems/jump-game-ii/
-
-    Sum of all binary search trees in a tree. So, basically, the interviewer wanted to create a tree and then if there was a BST, add the value of all the nodes in the tree. SDE2
-
-    OOP/Coding: Design a game where there are multiple players, you can either add a new player, update their score or display Leadership Board SDE2
-
-    Design phone bill calculator
-
-    [K maximum sum combinations from two arrays] - GeeksfGeeks question
-
-    There are N trees in Jon's backyard and the height of tree i is h[i]. Jon doesn't like the appearance of it and is planning to increase and decrease the height of trees such that the new heights are in strictly increasing order. Every day he can pick one tree and increase or decrease the height by 1 unit. Heights can be 0 or even negative (it's a magical world).
-    https://leetcode.com/discuss/interview-question/1171979/a-good-question-of-amazon-sde
-
-    This problem is a variant of closest pair sum. You'll be given two arraysarr1 = { {1, 2000}, {2, 3000}, {3, 4000} }arr2 = { { 1, 5000 }, {2, 3000} }the first element of every pair represents id and the second value represents the value.and a target x = 5000Find the pairs from both the arrays whose vaue add upto a sum which is less than given target and should be close to the target.
-
-    Output for the above example:{ {1, 2} } // Note that the output should be in id's
-
-    I cleared all the test cases for the first problem (will share), but for this problem, I couldn't clear 3 test cases which were of handling duplicates!In the online assesment this problem was sort of tagged as approximate solution, does anyone know what that means?Awaiting for the result!
-
-    https://leetcode.com/problems/find-median-from-data-stream/
-
-    Variation of https://leetcode.com/problems/concatenated-words/
-
-    Given a large list of words. Some of these are compounds, where all parts are also in the List. Write a method that will find all combinations where one word is a composite of two or more words from the same list and return them.
-
-    https://leetcode.com/discuss/interview-question/545748/amazon-subsidiary-phone-concatenated-words
-
-    Given two number in the form of sting, we have to perform two operations: Remove all the zeroes from the number and then add the two numbers.
-
-    Given two numbers in the form of LinkedList we have to add the numbers. But there was a condition that we cannot reverse the linkedlist.
-
-    https://leetcode.com/problems/asteroid-collision/
-
-    https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/
-
-    https://leetcode.com/problems/minimum-knight-moves/
-
-    Group Product Id pairs into Categories ****https://leetcode.com/discuss/interview-question/690707/Amazon-or-Phone-Interview-or-Group-Product-Id-pairs-into-Categories
-
-    https://leetcode.com/problems/word-break-ii/
-
-    Search for smallest element in sorted rotated list
-
-    https://leetcode.com/problems/binary-tree-right-side-view/
 
 
 
@@ -7144,6 +6358,792 @@ compiled a list of questions people have been asked for Amazon who have had 3 vi
     Minesweeper (#529)
     Diameter of Binary Tree (#543)
     Reorganize String (#767)
+
+https://leetcode.com/discuss/interview-question/460599/Blind-75-LeetCode-Questions 
+## Array
+
+- [x] [Two Sum](https://leetcode.com/problems/two-sum/)
+- [x] [Best Time to Buy and Sell Stock](https://leetcode.com/problems/best-time-to-buy-and-sell-stock/)
+- [x] [Contains Duplicate](https://leetcode.com/problems/contains-duplicate/)
+- [x] [Product of Array Except Self](https://leetcode.com/problems/product-of-array-except-self/)
+- [x] [Maximum Subarray](https://leetcode.com/problems/maximum-subarray/)
+- [x] [Maximum Product Subarray](https://leetcode.com/problems/maximum-product-subarray/)
+- [x] [Find Minimum in Rotated Sorted Array](https://leetcode.com/problems/find-minimum-in-rotated-sorted-array/)
+- [x] [Search in Rotated Sorted Array](https://leetcode.com/problems/search-in-rotated-sorted-array/)
+- [x] [3Sum](https://leetcode.com/problems/3sum/)
+- [x] [Container With Most Water](https://leetcode.com/problems/container-with-most-water/)
+
+---
+
+## Binary
+
+- [ ] [Sum of Two Integers](https://leetcode.com/problems/sum-of-two-integers/)
+- [ ] [Number of 1 Bits](https://leetcode.com/problems/number-of-1-bits/)
+- [ ] [Counting Bits](https://leetcode.com/problems/counting-bits/)
+- [ ] [Missing Number](https://leetcode.com/problems/missing-number/)
+- [ ] [Reverse Bits](https://leetcode.com/problems/reverse-bits/)
+
+---
+
+## Dynamic Programming
+
+- [ ] [Climbing Stairs](https://leetcode.com/problems/climbing-stairs/)
+- [ ] [Coin Change](https://leetcode.com/problems/coin-change/)
+- [ ] [Longest Increasing Subsequence](https://leetcode.com/problems/longest-increasing-subsequence/)
+- [ ] [Longest Common Subsequence](https://leetcode.com/problems/longest-common-subsequence/)
+- [ ] [Word Break Problem](https://leetcode.com/problems/word-break/)
+- [ ] [Combination Sum](https://leetcode.com/problems/combination-sum-iv/)
+- [ ] [House Robber](https://leetcode.com/problems/house-robber/)
+- [ ] [House Robber II](https://leetcode.com/problems/house-robber-ii/)
+- [ ] [Decode Ways](https://leetcode.com/problems/decode-ways/)
+- [ ] [Unique Paths](https://leetcode.com/problems/unique-paths/)
+- [ ] [Jump Game](https://leetcode.com/problems/jump-game/)
+
+---
+
+## Graph
+
+- [ ] [Clone Graph](https://leetcode.com/problems/clone-graph/)
+- [ ] [Course Schedule](https://leetcode.com/problems/course-schedule/)
+- [ ] [Pacific Atlantic Water Flow](https://leetcode.com/problems/pacific-atlantic-water-flow/)
+- [ ] [Number of Islands](https://leetcode.com/problems/number-of-islands/)
+- [ ] [Longest Consecutive Sequence](https://leetcode.com/problems/longest-consecutive-sequence/)
+- [ ] [Alien Dictionary (Leetcode Premium)](https://leetcode.com/problems/alien-dictionary/)
+- [ ] [Graph Valid Tree (Leetcode Premium)](https://leetcode.com/problems/graph-valid-tree/)
+- [ ] [Number of Connected Components in an Undirected Graph (Leetcode Premium)](https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph/)
+
+---
+
+## Interval
+
+- [ ] [Insert Interval](https://leetcode.com/problems/insert-interval/)
+- [ ] [Merge Intervals](https://leetcode.com/problems/merge-intervals/)
+- [ ] [Non-overlapping Intervals](https://leetcode.com/problems/non-overlapping-intervals/)
+- [ ] [Meeting Rooms (Leetcode Premium)](https://leetcode.com/problems/meeting-rooms/)
+- [ ] [Meeting Rooms II (Leetcode Premium)](https://leetcode.com/problems/meeting-rooms-ii/)
+
+---
+
+## Linked List
+
+- [x] [Reverse a Linked List](https://leetcode.com/problems/reverse-linked-list/)
+- [x] [Detect Cycle in a Linked List](https://leetcode.com/problems/linked-list-cycle/)
+- [x] [Merge Two Sorted Lists](https://leetcode.com/problems/merge-two-sorted-lists/)
+- [x] [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/)
+- [x] [Remove Nth Node From End Of List](https://leetcode.com/problems/remove-nth-node-from-end-of-list/)
+- [x] [Reorder List](https://leetcode.com/problems/reorder-list/)
+
+---
+
+## Matrix
+
+- [ ] [Set Matrix Zeroes](https://leetcode.com/problems/set-matrix-zeroes/)
+- [ ] [Spiral Matrix](https://leetcode.com/problems/spiral-matrix/)
+- [ ] [Rotate Image](https://leetcode.com/problems/rotate-image/)
+- [ ] [Word Search](https://leetcode.com/problems/word-search/)
+
+---
+
+## String
+
+- [ ] [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/)
+- [ ] [Longest Repeating Character Replacement](https://leetcode.com/problems/longest-repeating-character-replacement/)
+- [ ] [Minimum Window Substring](https://leetcode.com/problems/minimum-window-substring/)
+- [ ] [Valid Anagram](https://leetcode.com/problems/valid-anagram/)
+- [ ] [Group Anagrams](https://leetcode.com/problems/group-anagrams/)
+- [ ] [Valid Parentheses](https://leetcode.com/problems/valid-parentheses/)
+- [ ] [Valid Palindrome](https://leetcode.com/problems/valid-palindrome/)
+- [ ] [Longest Palindromic Substring](https://leetcode.com/problems/longest-palindromic-substring/)
+- [ ] [Palindromic Substrings](https://leetcode.com/problems/palindromic-substrings/)
+- [ ] [Encode and Decode Strings (Leetcode Premium)](https://leetcode.com/problems/encode-and-decode-strings/)
+
+---
+
+## Tree
+- [x] [Maximum Depth of Binary Tree](https://leetcode.com/problems/maximum-depth-of-binary-tree/)
+- [x] [Same Tree](https://leetcode.com/problems/same-tree/)
+- [x] [Invert/Flip Binary Tree](https://leetcode.com/problems/invert-binary-tree/)
+- [ ] [Binary Tree Maximum Path Sum](https://leetcode.com/problems/binary-tree-maximum-path-sum/)
+- [x] [Binary Tree Level Order Traversal](https://leetcode.com/problems/binary-tree-level-order-traversal/)
+- [ ] [Serialize and Deserialize Binary Tree](https://leetcode.com/problems/serialize-and-deserialize-binary-tree/)
+- [x] [Subtree of Another Tree](https://leetcode.com/problems/subtree-of-another-tree/)
+- [ ] [Construct Binary Tree from Preorder and Inorder Traversal](https://leetcode.com/problems/construct-binary-tree-from-preorder-and-inorder-traversal/)
+- [ ] [Validate Binary Search Tree](https://leetcode.com/problems/validate-binary-search-tree/)
+- [ ] [Kth Smallest Element in a BST](https://leetcode.com/problems/kth-smallest-element-in-a-bst/)
+- [ ] [Lowest Common Ancestor of BST](https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-search-tree/)
+- [ ] [Implement Trie (Prefix Tree)](https://leetcode.com/problems/implement-trie-prefix-tree/)
+- [ ] [Add and Search Word](https://leetcode.com/problems/add-and-search-word-data-structure-design/)
+- [ ] [Word Search II](https://leetcode.com/problems/word-search-ii/)
+
+---
+
+## Heap
+
+- [ ] [Merge K Sorted Lists](https://leetcode.com/problems/merge-k-sorted-lists/)
+- [ ] [Top K Frequent Elements](https://leetcode.com/problems/top-k-frequent-elements/)
+- [ ] [Find Median from Data Stream](https://leetcode.com/problems/find-median-from-data-stream/)
+
+## Important Link:
+[14 Patterns to Ace Any Coding Interview Question](https://hackernoon.com/14-patterns-to-ace-any-coding-interview-question-c5bb3357f6ed)
+I compiled a list of facebook phone interview questions from this discuss section. Hope it helps!!
+
+https://leetcode.com/problems/product-of-array-except-self/
+
+https://leetcode.com/problems/leftmost-column-with-at-least-a-one/
+
+https://leetcode.com/problems/employee-free-time/
+
+https://www.*.org/lowest-common-ancestor-in-a-binary-tree-set-2-using-parent-pointer/
+
+https://leetcode.com/problems/subarray-sum-equals-k/
+
+https://leetcode.com/problems/copy-list-with-random-pointer/
+
+https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
+
+https://leetcode.com/problems/word-break-ii/
+
+Validate Single Binary Tree
+
+    https://leetcode.com/discuss/interview-question/347374/
+
+Task Scheduler
+
+    https://leetcode.com/discuss/interview-question/673575/Facebook-or-Phone-or-Task-Scheduler
+    https://leetcode.com/problems/task-scheduler/
+
+https://leetcode.com/problems/target-sum/
+
+https://leetcode.com/problems/generate-parentheses/
+
+https://leetcode.com/problems/nth-digit/
+
+https://leetcode.com/problems/insert-delete-getrandom-o1/
+
+https://leetcode.com/problems/insert-delete-getrandom-o1-duplicates-allowed/
+
+https://leetcode.com/problems/accounts-merge/
+
+https://leetcode.com/problems/valid-word-abbreviation/
+
+https://leetcode.com/problems/candy-crush/
+
+https://leetcode.com/problems/koko-eating-bananas/
+
+https://leetcode.com/problems/binary-tree-right-side-view/
+
+https://leetcode.com/problems/restore-ip-addresses/
+
+https://leetcode.com/problems/powx-n/
+
+https://leetcode.com/problems/russian-doll-envelopes/
+
+https://leetcode.com/problems/walls-and-gates/
+
+https://leetcode.com/problems/best-time-to-buy-and-sell-stock/
+
+https://leetcode.com/problems/find-largest-value-in-each-tree-row/
+
+https://leetcode.com/problems/add-strings/
+
+https://leetcode.com/problems/combination-sum/
+
+https://leetcode.com/problems/maximum-swap/
+
+Dot Product of Sparse vectors
+https://leetcode.com/discuss/interview-question/124823/
+
+    Find an efficient way to represent a vector (1,1,1,1,1,1,22,2,2,2,2,2,2,2,3,4,4,5,6,6,7,7,7,8,8,8,9,9,9,99,9,,1,1,1,1,1,1,2,3,34,3,4,,3,3,3,3....)
+    Use the representation you come up with to compute dot product of two vectors
+        Ex: If you come up with MyDataStructure to represent a vector, then your function signature will be
+        int dotProduct(MyDataStructure vector1, MyDataStructure vector2)
+        // dot product of two vectors [1,2,3,4] and [5,6,7,8] is 1 * 5 + 2 * 6 + 3 * 7 + 4 * 8
+        Take advantage of your "efficient" representation to compute the dot product faster.
+
+https://leetcode.com/problems/random-pick-with-weight/
+
+Some questions are the closest that it can get to the actual question. Like Russian Doll envelopes or Task Scheduler.
+1. Phone Screen:
+
+    https://leetcode.com/problems/find-all-anagrams-in-a-string/
+    A string / array problem involving distinct characters and window
+    https://leetcode.com/problems/shortest-bridge/
+    https://leetcode.com/problems/partition-equal-subset-sum/
+    https://leetcode.com/problems/valid-palindrome-ii/
+    https://leetcode.com/problems/kth-smallest-element-in-a-bst/
+    You are given a mn grid. You are asked to generate k mines on this grid randomly. Each cell should have equal probability of k / mn of being chosen. Your algorithm should run in O(m) time.
+    https://leetcode.com/problems/continuous-subarray-sum/
+    (Given a list of positive numbers and a target integer k, write a function to check if the array has a continuous subarray which sums to k.)
+    https://leetcode.com/problems/verifying-an-alien-dictionary/
+    https://leetcode.com/problems/alien-dictionary/
+    https://leetcode.com/problems/course-schedule/
+    https://leetcode.com/problems/interval-list-intersections/
+    https://leetcode.com/problems/minimum-remove-to-make-valid-parentheses/
+    https://leetcode.com/problems/plus-one/
+    https://www.***.org/find-index-maximum-occurring-element-equal-probability/***
+    https://leetcode.com/problems/range-sum-of-bst/
+    Similar strings ("face", "eacf") returns true if only 2 positions in the strings are swapped. Here 'f' and 'e' are swapped in the example.
+    https://leetcode.com/problems/number-of-connected-components-in-an-undirected-graph
+    https://leetcode.com/problems/add-binary/
+    Given two binary search trees how do we merge everything so it prints inorder. The answer I gave was to run inorder on both trees and use "merge" from merge-sort.
+    https://leetcode.com/problems/valid-palindrome
+    https://leetcode.com/problems/add-strings
+    https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
+    https://leetcode.com/problems/lowest-common-ancestor-of-a-binary-tree
+    https://leetcode.com/problems/smallest-subtree-with-all-the-deepest-nodes/
+    https://leetcode.com/problems/binary-tree-paths
+    https://leetcode.com/problems/minimum-window-substring
+    How to remove duplicates from a list
+    https://leetcode.com/problems/maximum-subarray
+    https://leetcode.com/problems/valid-parentheses
+    https://leetcode.com/problems/merge-intervals
+    https://leetcode.com/problems/task-scheduler/
+    https://leetcode.com/problems/clone-graph/
+
+2. Coding Round 1:
+
+    https://leetcode.com/problems/insert-interval/
+    https://leetcode.com/problems/convert-a-number-to-hexadecimal/
+    https://leetcode.com/problems/rotate-array/
+    https://leetcode.com/problems/k-closest-points-to-origin/
+    https://leetcode.com/discuss/interview-question/124759/
+    https://leetcode.com/problems/product-of-array-except-self
+    https://leetcode.com/problems/find-all-anagrams-in-a-string/
+    https://leetcode.com/problems/minimum-window-substring/
+    https://leetcode.com/problems/closest-binary-search-tree-value/
+    https://leetcode.com/problems/insert-delete-getrandom-o1/
+    https://leetcode.com/problems/fraction-to-recurring-decimal/
+    https://leetcode.com/problems/powx-n
+    https://leetcode.com/problems/subarray-sum-equals-k
+    https://leetcode.com/problems/best-time-to-buy-and-sell-stock
+    https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii
+    https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iv
+    https://leetcode.com/problems/add-and-search-word-data-structure-design
+    https://leetcode.com/problems/sudoku-solver/
+    https://leetcode.com/discuss/interview-question/338948/Facebook-or-Onsite-or-Schedule-of-Tasks
+    https://leetcode.com/problems/binary-tree-maximum-path-sum
+    https://leetcode.com/problems/maximum-subarray
+    https://leetcode.com/problems/move-zeroes
+    https://leetcode.com/problems/valid-number
+    https://leetcode.com/problems/first-bad-version/
+
+3. Coding Round 2:
+
+    https://leetcode.com/problems/valid-number/
+    You have an API to check if is it possible to move left, right, up, down and one more method to check if current position is the last one. Find the shortest way to the last position. You don't have any data structure - only API.
+    https://leetcode.com/problems/serialize-and-deserialize-binary-tree/
+    https://leetcode.com/problems/group-shifted-strings/
+    https://leetcode.com/problems/task-scheduler/
+    Calculate tax if Salary and Tax Brackets are given as list in the form
+    [ [10000, 0.3],[20000, 0.2], [30000, 0.1], [null, .1]]
+    null being rest of the salary
+    Is there a way to reach (0,0) from a mXn matrix to (m-1,n-1) position and give the path.
+    https://leetcode.com/problems/simplify-path/
+    n-ary Tree with each node having a boolean flag. Traverse all the nodes with only boolean flag = True. Return the total distance traveled from root to all those nodes.
+    https://leetcode.com/problems/product-of-array-except-self/
+    https://leetcode.com/discuss/interview-question/432086/Facebook-or-Phone-Screen-or-Task-Scheduler/394783
+    https://leetcode.com/problems/find-all-anagrams-in-a-string
+    https://leetcode.com/problems/is-graph-bipartite
+    https://leetcode.com/problems/merge-sorted-array
+    https://leetcode.com/problems/maximum-subarray
+    https://leetcode.com/problems/serialize-and-deserialize-binary-tree
+    https://leetcode.com/problems/remove-invalid-parentheses/
+    https://leetcode.com/problems/subarray-sum-equals-k/
+    https://leetcode.com/problems/binary-tree-level-order-traversal/
+    https://leetcode.com/problems/longest-increasing-path-in-a-matrix/
+    https://leetcode.com/problems/custom-sort-string
+    https://leetcode.com/problems/read-n-characters-given-read4
+    https://leetcode.com/problems/remove-invalid-parentheses
+    https://leetcode.com/problems/palindrome-permutation
+    https://leetcode.com/problems/max-consecutive-ones-iii
+    https://leetcode.com/problems/range-sum-of-bst
+    https://leetcode.com/problems/exclusive-time-of-functions
+    https://leetcode.com/problems/search-in-rotated-sorted-array/
+    https://leetcode.com/problems/search-in-rotated-sorted-array-ii/
+
+4. Design:
+
+    Design Google search
+    Some question related to caching and balancing. Not exactly the "design twitter" type of question, but expect to talk about different components, latency, throughput, consistency and availability.
+    A remote server is not responding. Debug the issue. Needed to cover entire TCP/IP stack(fragmentation/icmp/etc) + machine metrics (vmstat,iostat,strace etc). Describe virtual memory in terms of demand paging.
+    2 machines are connected, suddenly 1 machine is responding slowly. Why ?
+    We had a good discussion in which we discussed everything under the sun, from NFS being bad to Networking being wrong to Kernel running out of resources(buffer-cache/inodes/virtual memory). Interviewer was interested to know the commands that i would use (strace, lsof, readlink, cat /proc/pid etc).
+    Copy some resource from N sources to M sinks. where N could be < 10 and M could be 10k/Millions etc.
+    Design File Storage System. Like Dropbox, Google Drive
+    Not any fancy one like design Twitter or Uber. More on scheduling service side and i designed using SQL appraoch. Discussed concuurency issues, Table schemas, composite keys etc.
+    Design recommendation of celebrities to user on Instagram
+    Design search for Twitter
+    Design a Content publishing site with privacy restrictions.
+    System Design of Uber. He liked my design. He was really nice guy, i felt he was interested in my success.
+    Design a type ahead features for a website. We discussed various data structures, advantage /disadvantages. Lot of different cases, scenario to handle etc.
+    Design instagram client side.
+    Design a leetcode contest, leadership board system
+    Design Instagram
+    Design keyword search in FB Posts
+    There are music providers like spotify, apple music etc. Design a service for these providers to display top 10 songs played by each user. Was aked to write ER tables and API's.
+    Design a system like Hacker Rank for a programming contest and their ranking.
+
+5. Behavioral:
+
+    Work experience, past projects, standard "tell me about a time" questions, hypothetical scenario questions
+    Usual stuff around things that I am proud of/ projects that I regret etc
+    Tell me about your current role
+    Tell me about a projects you are proud of
+    Tell Me About A Time When You Had To Give Someone Difficult Feedback. How Did You Handle It?(What kind of feedback you give ?)
+    Tell me about a time when you had a conflict with a manage and how you resolved it
+    What's the most difficult/challenging problem you have had to solve?
+    Which environment is best to you to work ?
+    Tell about best decision in your life from childhood ? Decision that changed your life
+    On which topics you want improve? What are doing to impoving on that topics ? Did you try build project on that topics ?
+
+## PamazonInterview
+
+
+
+
+A copy of my personal incomplete list of questions I found on Amazon's Interview process from end of 2020 - 2021.
+Purposely very verbose so as to allow to find the original post (via google search).
+Feel free to comment missing questions so that I add them to the list.
+
+Onsite
+
+All Combined 2021 | SDE & New Grad
+
+Tips
+
+    I feel like to pass the onsite interview, you must demonstrate stong leadership principles and communication skills. The problems weren't too hard so I'm guessing they're looking to see if you can clearly explain your thought process.
+
+    I personally think I will not get the offer because from my experience you either have to get everything perfect or you will fail. For me I can only say 2/4 interviews went perfectly thus I probably will get rejected. Alas, I do have another final round interview this August so I have another chance.
+
+    One Leetcode Medium Question. Rather than the actual code, they were mostly interested in how I approach the problem and I had to speak aloud about my thought process in solving the problem. Heard back within 3 business days that they would like to extend the offer. If you practice Leetcode with full concentration then there is no reason not to clear the interviews at big companies. With regards to LP, if you have 2 scenarios which you can explain in detail for each of the LP principles, you are golden. All the best for everyone who is preparing.
+
+    Finally, one last piece of advice. Please, PLEASE, avoid remembering the exact questions, but rather focus on learning the actual patterns, data structures, and logic behind each exercise.
+
+    Experience -
+
+        Initial 20 minutes they will ask you LP questions only. Its not like they will ask just one or two questions on LP.
+
+        Next 20 minutes will be dedicated to coding. Links to coding platform will be shared. They wont be able to compile the code, but will see the way you are coding. One thing common in all rounds were they wanted me to write the code in OOD format. It was not like i just wrote the method and its done. They wanted me to write the object creation, function calls etc. I was not done with full implementation in round 1 and round 3, they stopped me like 2 minutes before 20 minutes are completed and asked me to write the OOD format for whole code.
+
+        NOTE - I was not able to complete full implementation but i explained the approach very well, step by step. Its okay to go back and forth sometimes, just tell them i am thinking out loud, i am making connections to find optimal way :)
+
+        3 Last five minutes were just if i have any questions for them.
+
+    Finally I would suggest anyone who is appearing for the Amazon technical interview to focus on proper naming of variables and code readability and reusabality aspects as well.
+
+Questions
+
+Old https://leetcode.com/discuss/interview-question/488887/amazon-final-interview-questions-sde1 Amazon Final Interview Questions | SDE1 - Google Docs
+
+    Number of Islands,
+
+    Level Order (and Zigzag) Tree Traversal,
+
+    Word Series (Word Ladder 1 & 2, Word Break 1 & 2, Word Search 1 & 2).
+
+    "parking lot" OOD question
+
+    Bloomberg | Software Engineering Intern | London | January 2020 [Offer] - LeetCode Discuss
+
+    Amazon Dublin Ireland | Onsite - SDE New Grad 2021 | Income Calculator - LeetCode Discuss
+
+    What are Design patterns? example and explanation? https://leetcode.com/discuss/interview-experience/1060893/amazon-sde-new-grad-2021-dublin-experience-offer
+
+    Round2 Onsite: This was a class design. In the beginning, there were 2 LP questions then he asked how a hash table is implemented as a starter and then asked to design a file system and implement search on the filesystem based on certain parameters (like file size creation date etc)
+
+    https://leetcode.com/discuss/interview-question/609070/Amazon-OOD-Design-Unix-File-Search-API
+
+    Round 3: Bar raiser Basically asked LP questions and asked to Design a task scheduler (in memory) and then implement a function that finds the time a certain task takes to complete (given that there exist tasks that have to be executed before it )
+
+    Round 4: Simple Number of islands question along with LP questions
+
+    1 OOP questions variant of UNIX command, Game of Life Question and Iterator Question.
+
+    Remove all duplicate numbers from a list.
+
+    https://leetcode.com/problems/min-stack/ However, it came with the constraint that we would be needing extra O(n) space. I was also asked to implement exception handling to deal with situations when you call pop() or getMin() on an empty stack.
+
+    First round: 2-3 behavioral questions followed by a coding question. The question was given a binary tree find a subtree within the binary tree that adds up to a certain target sum.
+
+    Second round: 2-3 behavoral questions followed by an OOD question. The question was a bit vague and I had a hard time understanding their english but essentially it was to design a wharehouse class that had certain constraints such that the particular wharehouse could only store certain products.
+
+    Fourth round: 2-3 behavioral questions. This was another coding round, which involved taking a string that say said "This sweater cost $40 dollars." The objective was to take that number and apply a 20% discount and return the string back with the updated price, i.e., "This sweater cost $32 dollars.".
+
+    This round was interesting since it was not any of the Leetcode questions. I was given certain conditions for a valid transaction and I had to write a function that will determine if the transaction is valid or not. The goal of this round was to see how I can write a maintainable and scalable code. For example, how can we add more conditions for a valid transaction and still not alter the main function very much. I had LP questions as part of this round also.
+
+    Find the count of a given sequence that appears in an array. There can be any amount of characters between the numbers of the sequence. ex 4,5,6,2 would have a count of 1.
+
+    sequence 4,6,2
+
+    array [ 3, 4, 4, 6, 7, 8 , 2, 6, 9, 2]
+
+    count of sequences: 6
+    https://leetcode.com/discuss/interview-question/437362/amazon-sde-count-of-sequences-within-an-array
+
+    2 LP´s and Medium exercise on Trie Structure (make sure you know how to use a Trie, the Explore section here has a really good card on it). Really similar to an Amazon tagged exercise.
+
+    2 LP´s, then started with an extremely simple exercise, and afterwards, the interviewer started adding complexity, to see how I adapted my solution so that it scaled. The interviewer was testing my knowledge on Object Oriented Design, which I use in my everyday work, but had not prepared for the interview. This was almost a disaster, my solution was far from good.
+
+    Course Schedule II -
+
+    Given huge database of sentences, write a class to find most frequently used words
+
+    Questions on data structures like array list, linked list, hash table, binary search tree. Differences between these data structures and when would you use which one. Inheritance and Composition.
+
+    Coding: Design a Tic Tac Toe Game
+
+    Given a graph and destination D, find shortest path between all nodes. Not given any graph implementation, and input is a list of edges ([1,2,3] = Node 1 to Node 2, distance 3). Had to implement my own adjacency list and "nodes" (Dijkstra's Algorithm)
+
+    Similar to this question, but exclude the combined word (ex. instead of [['car','super', 'supercar'], the answer is [['car','super'],)https://leetcode.com/discuss/interview-question/314550/amazon-onsite-interview-concatenated-words
+
+    https://leetcode.com/problems/copy-list-with-random-pointer/
+
+    https://leetcode.com/problems/longest-happy-prefix/
+
+    https://leetcode.com/problems/insert-interval/
+
+    Design a system to generate and apply coupons for e-commerce site based on product and its category.
+
+    https://leetcode.com/problems/lfu-cache/
+
+    Find the next value from the target node using BST
+
+    https://leetcode.com/problems/string-to-integer-atoi/
+
+    Longest common prefix among an array of strings - but the longest between any two (instead of the longest in all)
+
+    https://leetcode.com/problems/boundary-of-binary-tree/
+
+    https://leetcode.com/problems/integer-to-roman/
+
+    K most frequent items(item_id) in a stream. Input is a stream of (item_id,timestamp).
+
+    This I was able to easily solve using hashmap and min-heap
+
+    Then, Interviewer asked me to find frequent items in last hour given a timestamp.
+
+    For example, Given time 6:07 PM, Return k most frequent items from 5:07 PM to 6:07 PM.
+
+    Gave an answer using queue, hashmap and min-heap, Not an optimal answer, But it worked.
+
+    Three sum
+
+    Round 1 - 2 interviewers https://leetcode.com/discuss/interview-experience/1060893/Amazon-SDE-new-grad-2021-Dublin-Experience-or-Offer/854173
+
+        Implement queue using stack
+        Find loop in single linkedlist
+        find missing element in an array
+        Explain any sorting algorithm
+        Time and space complexity for the above problems
+        Difference similarity between list, linkedlist and array
+        Implementation of Hashmap
+        Difference between set, hashmap, list
+
+    Round 2 - 1 inerviewer
+
+        2 LP questions
+        What are Design patterns? example and explanation?
+        Best coding practices
+        https://leetcode.com/problems/integer-to-english-words/
+        Time complexity for the above problem
+
+    Round 3 - 1 interviewer
+
+        Print matrix spirally. Time and space complexity for the above problem
+
+    Given an array of large numbers and a number K, give an algorithm to search for a triplet whose sum is K. You can modify the array. You can print any triplet whose sum is K.
+
+    After basic introduction, the interviewer asked me questions about Hashmaps. such as time complexity and how to handle collisions. And he asked me how would I implement a structure to store contact informations(phones numbers, names and area codes). I think I did ok in this part, and the interviewer agreed with me on how I would use a hashmap to do so.
+
+    https://leetcode.com/problems/valid-parentheses/
+
+    Merge List + find Top K Elements , I solved this using a Heap to merge the Lists, and a later variation involved using BFS, basically the question was , Recommend a user features that are used by friends and friends of friends N - level deep. Given an api which can give you user's friends and friends most used features.
+
+    https://leetcode.com/problems/number-of-islands/
+
+    https://leetcode.com/problems/knight-probability-in-chessboard/
+
+    Given a positive integer N, and a starting point 1 one can perform any of the following 2 operations in one step: https://leetcode.com/discuss/interview-experience/906535/amazon-sde-i-bangalore-october-2020-offer
+
+        Add 1 to the number
+        Double the number
+
+    The task is to find the minimum number of steps to reach N (desired complexity O(log n)).
+
+    Given a set of N numbers (both positive and negative) sorted in increasing order with A[i] < A[j] for all i<j, find whether there exists an index i (i = 1 .. N) such that A[i] = i. If multiple answers are present return any one of them. (desired complexity O(log n)).
+
+    Give the design of an automated valet parking system with the following specifications:
+
+        There are 3 parking areas (each of different sizes) for 3 different vehicle sizes - small, medium and large.
+        Small one can accommodate only small vehicles, medium can accommodate small and medium vehicles and similarly for the large one.
+        Design a system which issues a parking ticket to a vehicle entering the lot with the optimal parking space allotted to it. For eg., if a medium vehicle arrives and both medium and large parking areas have vacant spaces, the vehicle should be allotted the medium slot.
+        Also design a syntax for the token ID which is generated when each vehicle enters the lot. The ID should be uniquely able to determine the details of the slot where the vehicle is parked for smooth parking and un-parking.
+        Provide the class design of the same.
+
+    Virtual Onsite Round 3 (Bar Raiser, Coding + CS Fundamentals)
+
+        Given a set of N integers find the kth largest contiguous subarray sum.
+        Questions on OS like describe the boot up process of OS.
+        Difference between caching, paging and buffering.
+        Difference between stack and heap memory, calloc and malloc, etc.
+        Things to keep in mind while designing a software product (scalability, memory leaks, deadlocks).
+
+    Design a restaurant table booking system with the following specifications:
+
+        The restaurant has X tables of size 2, Y tables of size 3 and Z tables of size 4.
+        There are 3 slots from 6:30 pm to 11 pm, each of 1.5 hrs.
+        Restaurant can take bookings upto 7 days in advance.
+        No two parties will share a table.
+        A pack of size N should always be assigned the largest table available.
+        Wastage of seats should be minimised.
+        Provide the database structure to support the above constraints (space should be optimised).
+        Provide an algorithm to allot table to an incoming reservation with the following specs:
+            Allot table(s) to a group of N people for the ith day and the jth slot.
+        Provide pseudo code for the algorithm stated above.
+
+    Search for smallest element in sorted rotated list
+
+    Tell me about a situation when you had a tight deadline and what are the sacrifices you made to achieve the deadline.
+
+    TTL LRU Cache.
+    https://leetcode.com/discuss/interview-question/284925/ttl-lru-cache
+
+    Tell me about a time you couldn't finish your task within the given deadline.
+
+    flatten a hierarchical linked list.
+
+    A variant of topological sort in a graph.
+
+    Find smallest +ve missing integer from given array without extra space.
+
+    (follow up : Array can contain both positive and negative numbers).
+
+    Ex : ar [1,9,8] output :2
+
+    You have locking suitcase system (the one in which there will be number codes). Find the minimum number of steps to reach from given number to target number. You can move any place digit at a time. (for n-digit codes, discuss complexity). Ex : start : 0-0-1Target : 1-0-0 min steps = 2 …..changing an xth place digit by b will be counted as b steps. follow -up...what if you are not allowed to use certain numbers(not digits but whole number )(given as array)Ex: [100,234,115]
+
+    Implement a custom collection class with add, remove and getRandomOperations in O(1) time
+
+    https://leetcode.com/discuss/interview-question/1586723/amazon-sde-3-interview-question
+
+    https://leetcode.com/discuss/interview-question/system-design/685338/microsoft-onsite-design-the-t9-predictive-text-algorithm-and-system (not sure)
+
+    https://kobejean.github.io/algorithms/2020/03/08/the-award-budget-cuts-problem/
+
+    Poker Cards Game
+
+    As we all know that poker cards have four suites: Spades, Hearts, Clubs and Diamonds with figures from 1 to 13.
+
+    Now you are given a set of poker cards, you can pick any one card as the first card. And except for the first card, you can only pick the card that has the same suit or figure with the previous one.
+
+    Return the max number of cards you can.
+
+    For example: [(H, 3), (H, 4), (S, 4), (D, 5), (D, 1)], it returns 3 as follows: (H,3)-->(H,4)-->(S,4)
+
+    https://leetcode.com/discuss/interview-question/1030942/Amazon-Onsite-Inteview-Poker-Cards-Game
+
+    Given a game board| B ||A | C | D||E | F | G ||H | I | J|Rules of movinga. you can not move to same row.b. you can not move in same column.Given a starting point and number of moves tell the number of possible options https://leetcode.com/discuss/interview-question/1170079/amazon-onsite-imdb-team
+
+    Given an array of integers(pos/neg) in sorted order, return an array of elements square in sorted order.
+
+    Given an array of wine prices, any given year you can sell a bottle of wine only from either of the ends. Bottle of wine increases every year. Find max profit after selling all.
+
+    Given a uni-directed graph with numbers find maximum root to leaf sum with using only internal data structure.
+
+    https://leetcode.com/problems/binary-tree-maximum-path-sum/
+
+    https://leetcode.com/problems/word-break/
+
+    Given a dictionary of words and a string, state if the string if broken into multiple words consists of dictionary words.
+
+    I explained him the standard solution using BFS which is O(n) time ans O(n) space.However, the interviewer was deeply interested with me solving the question via making a Graph and then solving it.
+
+    https://leetcode.com/discuss/interview-question/600412/Amazon-onsite
+
+    A very similar question to this , same concept of BFS will applyGiven a 2D grid, each cell is either a zombie 1 or a human 0. Zombies can turn adjacent (up/down/left/right) human beings into zombies every hour. Find out how many hours does it take to infect all humans?https://leetcode.com/discuss/interview-question/411357/ Amazon | OA 2019 | 🧟‍♀️ Zombie in Matrix - LeetCode Discuss
+
+    given a list of unique strings, if the last char at string A match first char at string B then you can append them together: good+dog -> goodog . Now return the longest possible string (length of concatenated String, not the string number). https://leetcode.com/discuss/interview-question/250623/Onsite-question-for-Amazon-String-concatenation(Updated)/246655
+
+    Convert BST to Doubly Linked List without deforming tree and without using extra space except used for creating List. So this shouldn’t be done inplace.Time and Space Complexity of my solutions -: O(n) & O(1) respectively
+
+    You are given a subarray which has only 0’s and 1’s , Maximise the subarray containing 1’s and in this you can only flip one 0 , tell the index of that 0Similar to thisfind-zeroes-to-be-flipped-so-that-number-of-consecutive-1s-is-maximizedon GFGTime and Space Complexity of my solutions -: O(n) & O(1) respectively
+
+    Given 2 large files say file1, file2 consisting of strings of customerid - find the unique customers present in those files. Basically unique words (ex. customer1, customer 3, customer5 and so on)!
+
+    My approach - Solved using HashSet but interviewer told it won't work as input is very large and Set would exceed Memory limit. I told maybe something like divide and conquer but wasn't able to come up with the actual solution.
+
+    For SDE I found Amazon mostly ask Graph Medium questions for example:
+
+    323. Number of Connected Components in an Undirected Graph
+
+    547. Number of Provinces
+
+    http://leetcode.com/problems/generate-parentheses
+
+    This Question I have not seen in any platform. So I will be giving the question description. We have been given a string with parenthesis and characters in between. The parenthesis can be invalid also if it's invalid we have to return -1 and if it's valid then we need to find the maximum depth of the brackets.For eg. let s = "((((X))(((Y)))))" Output will be 5 in this caseThe string can have characters in between the brackets and it can be without characters in between also. I gave him the approach and after the initial discussion, he told me to optimize the space for validity checking of the brackets. After more discussion, I came with an optimized approach and he told it to code it. I wrote the code along with the time and space complexity.
+
+    https://leetcode.com/discuss/interview-question/995825/amazon-onsite-sql-library
+
+    implement business logic for amazon products with friends. Writing a function like you would in a work style
+
+    for the given binary tree find the distance or number of hop required to move from one node to another.
+
+    https://leetcode.com/problems/frog-jump SDE 2
+
+    https://leetcode.com/problems/sliding-puzzle/ SDE 2
+
+    Write a program to print the sum of two roman numbers
+
+    https://leetcode.com/problems/best-time-to-buy-and-sell-stock If there is a tie, then return the minimum days to finish the transaction. Example: [1 2 3 1 3], we can buy at index 0 and sell at 2, the profit is 2. but we can also buy at index 3 and sell at 4 which only takes 2 days. So return [3, 4]
+
+    describe the differences between Set, Map, Array, List and which data structure should be used with different scenarios
+
+    https://leetcode.com/problems/k-similar-strings/
+
+    We are given a list of cars, and the direction of the road they are in. We need to find the order in which cars leave the intersection. The list of cars have the cars at the intersection in order. However, if two cars are in opposite direction, for example East/West or North/South, they can leave the intersection even though other cars arrived before it.
+
+    Given a list of inputs in the form of a string array, for example [["Item: Bread", "Id:1"], ["Item: Meat", "Id:3"], ["Item: Sauce", Id:2], ["Item: Bread", "Id:4"]], we need to arrange the input string in order and output the result. The interviewer said do not worry about parsing the string. I gave the solution of sorting based on Id and then getting the result. It was very unclear what the interviewer was expecting. Also, I made the mistake of having only screen, and the interviewer said he was nodding to my questions, and I was writing code in another window. This was a very uncomfortable interview.
+
+    Write an API for Linux find command. It was this exact question: https://leetcode.com/discuss/interview-question/369272/Amazon-or-Onsite-or-Linux-Find-Command
+
+        Medium OOD question. Very similar to linux find command question (https://leetcode.com/discuss/interview-question/369272/Amazon-or-Onsite-or-Linux-Find-Command) but for validation of purchases. If you are good at applying SOLID principles, this should be solvable. The question was in Java, I spent a couple of minutes to convert it to Python.
+
+    https://leetcode.com/problems/russian-doll-envelopes/
+
+    https://leetcode.com/problems/best-time-to-buy-and-sell-stock-iii/
+
+    A variation of meeting rooms: https://leetcode.com/problems/meeting-rooms/Given a list of meeting rooms and a meeting reservation request. Find if the reservation request can be fulfilled or not.Follow up: What if the list of meeting rooms is sorted?Edit: I found a similar one here: https://leetcode.com/problems/my-calendar-i/
+
+    Coding: create stack with O(1) push, pop and min.
+
+    K most frequent items(item_id) in a stream. Input is a stream of (item_id,timestamp).
+
+    Then, Interviewer asked me to find frequent items in last hour given a timestamp.
+
+    For example, Given time 6:07 PM, Return k most frequent items from 5:07 PM to 6:07 PM.
+
+    Gave an answer using queue, hashmap and min-heap, Not an optimal answer, But it worked.
+
+    https://leetcode.com/problems/integer-to-roman/
+
+    https://leetcode.com/problems/reorder-data-in-log-files/
+
+    Design and implement a playlist of a user’s most recently played songs on Amazon music. It should support the following operations: getSong and addSong.
+
+    getSong – user should be able to search and get the song from the playlist if the song exists.
+
+    addSong – add the song into the playlist if the song is not already present.
+
+    Design a Parking Lot , Which takes assigns a ticket number a when car arrives and a vacant parking slot is available and rejects if not, Empty the parking slot when car departs. There were different types of cars and parking spots(small,medium and large).
+
+    https://leetcode.com/problems/longest-common-subsequence/
+
+    https://leetcode.com/problems/longest-consecutive-sequence/
+
+    https://leetcode.com/problems/trapping-rain-water/
+
+    Merge k sorted linked list & array. (Highly scalable solution was expected)
+
+    Implementaion of coin change variation of dynamic programming. -
+
+    https://leetcode.com/problems/design-in-memory-file-system/
+
+    https://leetcode.com/problems/copy-list-with-random-pointer/
+
+    https://leetcode.com/problems/product-of-array-except-self/
+
+    https://leetcode.com/problems/median-of-two-sorted-arrays/
+
+    https://leetcode.com/problems/rectangle-overlap/
+
+    https://leetcode.com/problems/design-tic-tac-toe/
+
+    https://leetcode.com/problems/longest-consecutive-sequence/solution/
+
+    https://leetcode.com/problems/concatenated-words/
+
+    https://leetcode.com/problems/word-search-ii/
+
+    https://leetcode.com/problems/making-file-names-unique/
+
+        Follow up question - Assume the tree as a Binary Search Tree & was asked to solve it.
+
+    https://leetcode.com/problems/find-all-anagrams-in-a-string/
+
+    Largest pair sum that is less than or equal to k in an array
+
+    https://leetcode.com/discuss/interview-question/369272/Amazon-or-Onsite-or-Linux-FindCommand
+
+    https://leetcode.com/problems/rotting-oranges/
+
+    https://leetcode.com/problems/all-paths-from-source-to-target/
+
+    https://leetcode.com/discuss/interview-question/algorithms/124715/amazon-is-cheese-reachable-in-the-maze
+
+    Implement operations for an AutoComplete feature. New Grad 2021
+
+        InsertWords(words) - Given a stream of words, store the words
+        CheckPrefix(prefix) - Returns if the prefix exists
+        SearchPrefix(prefix) Given a prefix string, return words starting with the prefix string.Eg: Insert Words {car, cart, carpool, bus, apple, cargo}SearchPrefix (car) -> car, cart, carpool, cargoFollow up questions – SearchPrefix() return in sorted order/ top k results
+
+    Isomorphic Strings New Grad 2021
+
+    Design Unix Find command - https://leetcode.com/discuss/interview-question/609070/Amazon-OOD-Design-Unix-File-Search-API New Grad 2021 Loading... (leetcode.com)
+
+    Design and implement a playlist of a user’s most recently played songs on Amazon music. It should support the following operations: getSong and addSong.
+
+    getSong – user should be able to search and get the song from the playlist if the song exists.
+
+    addSong – add the song into the playlist if the song is not already present.
+
+    In the logistic floor robots entered and exited, how many robot exist at any specific time. interviewer was not very specific about the question and I had to question a lot to understand and construct the problem statement.
+
+    https://leetcode.com/problems/jump-game-ii/
+
+    Sum of all binary search trees in a tree. So, basically, the interviewer wanted to create a tree and then if there was a BST, add the value of all the nodes in the tree. SDE2
+
+    OOP/Coding: Design a game where there are multiple players, you can either add a new player, update their score or display Leadership Board SDE2
+
+    Design phone bill calculator
+
+    [K maximum sum combinations from two arrays] - GeeksfGeeks question
+
+    There are N trees in Jon's backyard and the height of tree i is h[i]. Jon doesn't like the appearance of it and is planning to increase and decrease the height of trees such that the new heights are in strictly increasing order. Every day he can pick one tree and increase or decrease the height by 1 unit. Heights can be 0 or even negative (it's a magical world).
+    https://leetcode.com/discuss/interview-question/1171979/a-good-question-of-amazon-sde
+
+    This problem is a variant of closest pair sum. You'll be given two arraysarr1 = { {1, 2000}, {2, 3000}, {3, 4000} }arr2 = { { 1, 5000 }, {2, 3000} }the first element of every pair represents id and the second value represents the value.and a target x = 5000Find the pairs from both the arrays whose vaue add upto a sum which is less than given target and should be close to the target.
+
+    Output for the above example:{ {1, 2} } // Note that the output should be in id's
+
+    I cleared all the test cases for the first problem (will share), but for this problem, I couldn't clear 3 test cases which were of handling duplicates!In the online assesment this problem was sort of tagged as approximate solution, does anyone know what that means?Awaiting for the result!
+
+    https://leetcode.com/problems/find-median-from-data-stream/
+
+    Variation of https://leetcode.com/problems/concatenated-words/
+
+    Given a large list of words. Some of these are compounds, where all parts are also in the List. Write a method that will find all combinations where one word is a composite of two or more words from the same list and return them.
+
+    https://leetcode.com/discuss/interview-question/545748/amazon-subsidiary-phone-concatenated-words
+
+    Given two number in the form of sting, we have to perform two operations: Remove all the zeroes from the number and then add the two numbers.
+
+    Given two numbers in the form of LinkedList we have to add the numbers. But there was a condition that we cannot reverse the linkedlist.
+
+    https://leetcode.com/problems/asteroid-collision/
+
+    https://leetcode.com/problems/best-time-to-buy-and-sell-stock-with-cooldown/
+
+    https://leetcode.com/problems/minimum-knight-moves/
+
+    Group Product Id pairs into Categories ****https://leetcode.com/discuss/interview-question/690707/Amazon-or-Phone-Interview-or-Group-Product-Id-pairs-into-Categories
+
+    https://leetcode.com/problems/word-break-ii/
+
+    Search for smallest element in sorted rotated list
+
+    https://leetcode.com/problems/binary-tree-right-side-view/
+
+
 
 ## cyclic_sort_pattern
 
@@ -7975,5 +7975,712 @@ Sharing with you 30 golden rules to answer in System Design Interviews. The rule
     when working with large datasets, complex queries, or when performance is critical use CQRS pattern
     To maintain data consistency across multiple microservices in a transactional flow use SAGA pattern
 
+MBA programs don't have a monopoly on business knowledge.
 
-Generated on Tue Jun 20 03:19:15 PM IST 2023
+You can create your own real-world MBA and do it in a quarter of the time.
+
+Josh Kaufman wrote the international best seller, "The Personal MBA."
+
+He's spent over a decade sifting through the best business books in the world so you don't have to.
+
+Warning: this isn't for the faint hearted, you'll read a book a week for 6-months. Ready for the challenge?
+
+Save yourself $150,000 and follow this 24-week reading plan:
+
+Month 1: Marketing & Sales
+
+1. Permission Marketing – Seth Godin
+
+2. The 22 Immutable Laws of Marketing – Al Ries & Jack Trout
+
+3. The Psychology of Selling – Brian Tracy
+
+4. Pitch Anything – Oren Klaff
+
+Month 2: Finance/Accounting & Analysis
+
+5. Financial Intelligence for Entrepreneurs – Karen Berman & Joe Knight
+
+6. How to Read a Financial Report – John A. Tracy
+
+7. Thinking Statistically – Uri Bram
+
+8. The Economist Numbers Guide – Richard Stuteley
+
+Month 3: Negotiation & Decision Making
+
+9. Getting to Yes — Roger Fisher and William Ury
+
+10. Never Split The Difference — Chris Voss
+
+11. Sources of Power: How People Make Decisions – Gary Klein
+
+12. Smart Choices – John S. Hammond et al
+
+Month 4: Management & Leadership
+
+13. The Essential Drucker – Peter Drucker
+
+14. 12: The Elements of Great Managing – Rodd Wagner & James Harter
+
+15. Total Leadership – Stewart Friedman
+
+16. What Got You Here Won’t Get You There – Marshall Goldsmith
+
+Month 5: Project Management & Systems
+
+17. Making Things Happen – Scott Berkun
+
+18. Results Without Authority – Tom Kendrick
+
+19. Thinking in Systems – Donella Meadows
+
+20. Work the System – Sam Carpenter
+
+Month 6: Creativity & Strategy
+
+21. Myths of Innovation – Scott Berkun
+
+22. Innovation and Entrepreneurship – Peter Drucker
+
+23. Competitive Strategy – Michael Porter
+
+24. Blue Ocean Strategy – W. Chan Kim & Renée Mauborgne## business_books_MBA
+
+## concurrency_java
+
+
+i    Thread class: The Thread class is the most basic way to create a thread in Java. It provides a simple interface for creating and managing threads. To create a thread using the Thread class, you need to create a new instance of the Thread class and then call the start() method on the instance. The start() method will start the thread running.
+
+The Thread class also provides a number of methods for managing threads, such as the join() method, which will wait for the thread to finish running, and the sleep() method, which will pause the thread for a specified amount of time.
+
+    Runnable interface: The Runnable interface is a more powerful way to create a thread in Java. It provides a way to create a thread that performs a task that is defined by a separate class. To create a thread using the Runnable interface, you need to create a new class that implements the Runnable interface and then override the run() method in the class. The run() method is where you will define the task that the thread will perform.
+
+To create a thread using the Runnable interface, you need to create a new instance of the Thread class and then pass an instance of the class that implements the Runnable interface to the constructor of the Thread class. The start() method will then start the thread running.
+
+    Callable interface: The Callable interface is another powerful way to create a thread in Java. It provides a way to create a thread that returns a value. To create a thread using the Callable interface, you need to create a new class that implements the Callable interface and then override the call() method in the class. The call() method is where you will define the task that the thread will perform.
+
+To create a thread using the Callable interface, you need to create a new instance of the ExecutorService class and then call the submit() method on the instance, passing an instance of the class that implements the Callable interface to the method. The submit() method will return a Future object, which you can use to get the value that the thread returns.
+
+    ExecutorService: The ExecutorService class is a powerful way to create and manage a pool of threads. It provides a number of methods for creating and managing threads, such as the submit() method, which will submit a task to the pool, and the awaitTermination() method, which will wait for all of the tasks in the pool to finish running.
+
+The ExecutorService class is a good choice when you need to create a pool of threads that can be reused. For example, if you need to create a pool of threads that will download images from the internet, you can use the ExecutorService class to create the pool of threads and then submit the download tasks to the pool. The ExecutorService class will take care of creating and managing the threads, and you can focus on writing the code that performs the downloads.
+
+    ForkJoinPool: The ForkJoinPool class is a specialized type of ExecutorService that is designed for performing a large number of small, independent tasks. It is very efficient at using resources, and it can be used to perform tasks such as sorting a large array or searching for a value in a large database.
+    CompletableFuture: The CompletableFuture class is a powerful class that provides a way to create and manage a future that represents the completion of a task. It can be used to coordinate the execution of multiple tasks, and it provides a number of methods for getting the result of a task, checking the status of a task, and waiting for a task to finish.
+
+The CompletableFuture class is a good choice when you need to coordinate the execution of multiple tasks. For example, if you need to download an image and then resize it, you can use the CompletableFuture class to coordinate the execution of the download task and the resize task. The CompletableFuture class will take care of making sure that the tasks are executed in the correct order, and it will provide you with a way to get the result of the tasks.
+What happens when you provide more tasks than the threads can handle?
+
+If you provide more tasks than the threads can handle, the threads will start to queue up. The first thread will start running, and when it finishes, the next thread in the queue will start running. This will continue until all of the tasks have been completed.
+
+The number of tasks that a thread can handle depends on a number of factors, such as the complexity of the tasks, the amount of memory that the tasks use, and the amount of CPU time that the tasks require.
+
+If you are providing more tasks than the threads can handle, you may want to consider using a thread pool. A thread pool is a group of threads that are managed by the Java runtime environment. When you submit a task to a thread pool, the thread pool will start a new thread to execute the task. If there are no available threads in the pool, the task will be queued up. When a thread becomes available, the task will be executed.
+
+Thread pools can help to improve the performance of your application by ensuring that there are always threads available to execute tasks. They can also help to improve the scalability of your application by allowing you to handle more tasks without having to create more threads.
+
+Let’s say you have an application that is downloading images from the internet. You could use a single thread to download the images, but this would be very slow. Instead, you could use multiple threads to download the images. This would speed up the download process because the images could be downloaded in parallel. However, if you use too many threads, you could actually slow down the download process. This is because each thread would need to share the CPU and memory resources on the computer. If there are not enough CPU and memory resources available, the threads will start to compete for resources, which will slow down the download process.
+Managing queue size for each method
+
+Managing queue size can be crucial in multithreading to prevent resource starvation and overload. Here are some ways to manage queue size in different threading approaches:
+
+1.Thread Class: The Thread class has no built-in support for queue size management. However, you can manually manage the queue size by implementing a bounded buffer or using a BlockingQueue to limit the number of tasks that can be submitted to a thread at a time.
+
+2. Runnable Interface: Similar to the Thread class, the Runnable interface has no built-in support for queue size management. However, you can manually manage the queue size as mentioned above.
+
+class BoundedBuffer {
+    private int[] buffer;
+    private int size, count, head, tail;
+
+    public BoundedBuffer(int size) {
+        buffer = new int[size];
+        this.size = size;
+        count = 0;
+        head = 0;
+        tail = 0;
+    }
+
+    public synchronized void put(int value) throws InterruptedException {
+        while (count == size) {
+            wait();
+        }
+        buffer[tail] = value;
+        tail = (tail + 1) % size;
+        count++;
+        notifyAll();
+    }
+
+    public synchronized int take() throws InterruptedException {
+        while (count == 0) {
+            wait();
+        }
+        int value = buffer[head];
+        head = (head + 1) % size;
+        count--;
+        notifyAll();
+        return value;
+    }
+}
+
+class Task implements Runnable {
+    private BoundedBuffer queue;
+
+    public Task(BoundedBuffer queue) {
+        this.queue = queue;
+    }
+
+    public void run() {
+        try {
+            int value = queue.take();
+            // process the value
+        } catch (InterruptedException e) {
+            Thread.currentThread().interrupt();
+        }
+    }
+}
+
+public class Main {
+    public static void main(String[] args) {
+        int numTasks = 1000;
+        BoundedBuffer queue = new BoundedBuffer(100);
+
+        for (int i = 0; i < numTasks; i++) {
+            Runnable task = new Task(queue);
+            new Thread(task).start();
+        }
+    }
+}
+
+To catch unhandled exceptions in threads, 
+you can also use Thread.UncaughtExceptionHandler like this:
+
+Thread thread = new Thread(new MyRunnable());
+thread.setUncaughtExceptionHandler(new Thread.UncaughtExceptionHandler() {
+    @Override
+    public void uncaughtException(Thread t, Throwable e) {
+        // handle the uncaught exception
+    }
+});
+thread.start();
+
+3. Callable Interface: The Callable interface can be used with an ExecutorService to submit a task to a thread pool. You can create an ExecutorService with a fixed thread pool size and a bounded blocking queue to limit the number of tasks that can be submitted to the thread pool. This way, once the queue is full, the new tasks will wait until there is room in the queue.
+
+import java.util.concurrent.*;
+
+public class CallableExample {
+    public static void main(String[] args) {
+        int numThreads = 4;
+        BlockingQueue<Future<String>> queue = new LinkedBlockingQueue<>(numThreads);
+
+        ExecutorService executorService = Executors.newFixedThreadPool(numThreads);
+
+        for (int i = 0; i < numThreads; i++) {
+            Future<String> future = executorService.submit(new Task());
+            queue.add(future);
+        }
+
+        while (!queue.isEmpty()) {
+            try {
+                Future<String> future = queue.take();
+                String result = future.get();
+                System.out.println(result);
+            } catch (InterruptedException | ExecutionException e) {
+                System.err.println("Error occurred while executing task: " + e.getMessage());
+            }
+        }
+
+        executorService.shutdown();
+    }
+
+    private static class Task implements Callable<String> {
+        @Override
+        public String call() throws Exception {
+            // Your code to execute the task
+            return "Task completed successfully";
+        }
+    }
+}
+
+4. ExecutorService: The ExecutorService provides a built-in queue to manage the task queue size. You can set the queue size using the BlockingQueue parameter when creating an ExecutorService instance. The default implementation of the BlockingQueue is an unbounded queue, which can lead to memory issues if too many tasks are submitted. Important functions
+
+    setCorePoolSize(): This method sets the minimum number of threads that are always kept in the pool, even if there are no tasks to be executed.
+    setMaximumPoolSize(): This method sets the maximum number of threads that can be in the pool at any given time.
+    getCorePoolSize(): This method gets the minimum number of threads that are always kept in the pool, even if there are no tasks to be executed.
+    getMaximumPoolSize(): This method gets the maximum number of threads that can be in the pool at any given time.
+    getQueue(): This method gets the queue that is used to store the tasks that are waiting to be executed.
+
+    Also read about ThreadPoolExecutorFactoryBean, ThreadPoolTaskScheduler, and ScheduledExecutorFactoryBean.
+
+import org.springframework.core.task.TaskExecutor;
+
+public class MyTaskExecutor implements TaskExecutor {
+
+    private final ThreadPoolTaskExecutor executor;
+
+    public MyTaskExecutor() {
+        executor = new ThreadPoolTaskExecutor();
+        executor.setCorePoolSize(10);
+        executor.setMaxPoolSize(100);
+        executor.setQueueCapacity(25);
+        executor.setThreadNamePrefix("MyThread-");
+        executor.initialize();
+    }
+
+    @Override
+    public void execute(Runnable task) {
+        executor.execute(task);
+    }
+
+}
+//To use MyTaskExecutor
+private ThreadPoolTaskExecutor myTaskExecutor;
+
+public void someMethod() {
+    myTaskExecutor.execute(new Runnable() {
+        @Override
+        public void run() {
+            // Do some work here
+        }
+    });
+}
+
+Some corner cases that we need to be aware of while using an executor service:
+
+    Task dependency: If the tasks are dependent on each other, we need to ensure that they are executed in the right order. For example, if we have two tasks A and B, where B is dependent on A, we need to ensure that A is executed before B.
+    Task timeouts: We need to handle cases where a task may take too long to complete. We can set a timeout value for the tasks to ensure that they do not run indefinitely.
+    Task exceptions: We need to handle cases where a task may throw an exception. We can use a try-catch block to catch the exception and handle it appropriately.
+    Task cancellation: We need to handle cases where a task may need to be cancelled. We can use the Future interface to cancel a task.
+    Resource management: We need to ensure that the executor service does not consume too many resources such as memory, CPU, or network bandwidth. We can set limits on the number of threads or the size of the thread pool to manage resource usage.
+    Deadlock: We need to be careful while implementing tasks that may lead to a deadlock situation. For example, if two tasks are waiting for each other to complete, it can lead to a deadlock. We can avoid this by using a timeout or a timeout handler.
+    Thread safety: We need to ensure that the tasks and the resources accessed by them are thread-safe. For example, if two tasks are accessing the same resource concurrently, it may lead to data corruption or other issues.
+
+Some ways to handle variuos corner cases:
+
+RejectedExecutionException: 
+This occurs when the ExecutorService's task queue is full 
+and cannot accept any more tasks. To handle this, 
+you can catch the exception and either retry the task later 
+or notify the user that the task could not be executed.
+
+try {
+    executorService.submit(task);
+} catch (RejectedExecutionException e) {
+    // Handle the exception
+}
+
+TimeoutException: 
+This occurs when a task exceeds its timeout period before it is completed.
+
+try {
+    Future<T> future = executorService.submit(task);
+    T result = future.get(1, TimeUnit.SECONDS);
+} catch (TimeoutException e) {
+    // Handle the exception
+}
+
+ExecutionException: 
+This occurs when an exception is thrown while executing a task.
+
+try {
+    Future<T> future = executorService.submit(task);
+    T result = future.get();
+} catch (ExecutionException e) {
+    // Handle the exception
+}
+
+5. ForkJoinPool: The ForkJoinPool class has built-in support for queue size. management. You can set the maximum queue size using the ForkJoinPool.ForkJoinWorkerThreadFactory class. The default queue size is unbounded, which can lead to memory issues if too many tasks are submitted.
+
+    setParallelism(): This method sets the number of threads that are used to execute tasks in the pool.
+    getParallelism(): This method gets the number of threads that are used to execute tasks in the pool.
+    getQueue(): This method gets the queue that is used to store the tasks that are waiting to be executed.
+
+import java.util.concurrent.*;
+
+public class ForkJoinPoolExample {
+    public static void main(String[] args) {
+        
+        // Create a ForkJoinPool with parallelism level 4
+        ForkJoinPool forkJoinPool = new ForkJoinPool(4);
+
+        // Submit a task to the ForkJoinPool
+        forkJoinPool.submit(() -> {
+            // Task implementation goes here
+        });
+
+        // Get the parallelism level of the ForkJoinPool
+        int parallelismLevel = forkJoinPool.getParallelism();
+        System.out.println("Parallelism level: " + parallelismLevel);
+
+        // Set the parallelism level of the ForkJoinPool to 2
+        forkJoinPool.setParallelism(2);
+        parallelismLevel = forkJoinPool.getParallelism();
+        System.out.println("New parallelism level: " + parallelismLevel);
+
+        // Get the task queue of the ForkJoinPool
+        ForkJoinPool.ForkJoinWorkerThreadFactory threadFactory = forkJoinPool.getFactory();
+        ForkJoinPool.ForkJoinWorkerThread workerThread = threadFactory.newThread(forkJoinPool);
+        ForkJoinPool.WorkQueue queue = workerThread.workQueue;
+        System.out.println("Task queue size: " + queue.getQueuedTaskCount());
+    }
+}
+
+There are other ways to implement the ForkJoin pool in Java, such as:
+
+    Using the ForkJoinTask interface: This interface represents a task that can be executed asynchronously in the ForkJoin pool. You can create a class that implements this interface and override the compute() method to define the task that needs to be executed.
+    Using the RecursiveTask and RecursiveAction classes: These classes extend the ForkJoinTask class and provide additional methods to define tasks that need to be executed recursively. RecursiveTask returns a result, while RecursiveAction does not.
+    Using the ManagedBlocker interface: This interface provides a way to block the current thread until a task is completed. It can be used to implement non-ForkJoin tasks that need to be executed in the ForkJoin pool.
+
+import java.util.concurrent.*;
+
+//Using ForkJoinTask
+public class MyTask extends RecursiveAction {
+    private int start, end;
+
+    public MyTask(int start, int end) {
+        this.start = start;
+        this.end = end;
+    }
+
+    protected void compute() {
+        if ((end - start) < 100) {
+            for (int i = start; i < end; i++) {
+                // Perform some operation
+            }
+        } else {
+            int mid = (start + end) / 2;
+            invokeAll(new MyTask(start, mid), new MyTask(mid, end));
+        }
+    }
+
+    public static void main(String[] args) {
+        ForkJoinPool pool = new ForkJoinPool();
+        MyTask task = new MyTask(0, 1000);
+        pool.invoke(task);
+    }
+}
+
+//Using RecursiveTask
+public class MyTask extends RecursiveTask<Integer> {
+    private int start, end;
+
+    public MyTask(int start, int end) {
+        this.start = start;
+        this.end = end;
+    }
+
+    protected Integer compute() {
+        if ((end - start) < 100) {
+            int sum = 0;
+            for (int i = start; i < end; i++) {
+                sum += i;
+            }
+            return sum;
+        } else {
+            int mid = (start + end) / 2;
+            MyTask task1 = new MyTask(start, mid);
+            MyTask task2 = new MyTask(mid, end);
+            task1.fork();
+            int result2 = task2.compute();
+            int result1 = task1.join();
+            return result1 + result2;
+        }
+    }
+
+    public static void main(String[] args) {
+        ForkJoinPool pool = new ForkJoinPool();
+        MyTask task = new MyTask(0, 1000);
+        int result = pool.invoke(task);
+        System.out.println(result);
+    }
+}
+
+//Using RecursiveAction and custom ForkJoinWorkerThreadFactory
+public class MyTask extends RecursiveAction {
+    private int start, end;
+
+    public MyTask(int start, int end) {
+        this.start = start;
+        this.end = end;
+    }
+
+    protected void compute() {
+        if ((end - start) < 100) {
+            for (int i = start; i < end; i++) {
+                // Perform some operation
+            }
+        } else {
+            int mid = (start + end) / 2;
+            invokeAll(new MyTask(start, mid), new MyTask(mid, end));
+        }
+    }
+
+    public static void main(String[] args) {
+        ForkJoinWorkerThreadFactory factory = new ForkJoinWorkerThreadFactory() {
+            public ForkJoinWorkerThread newThread(ForkJoinPool pool) {
+                return new MyWorkerThread(pool);
+            }
+        };
+        ForkJoinPool pool = new ForkJoinPool(4, factory, null, false);
+        MyTask task = new MyTask(0, 1000);
+        pool.invoke(task);
+    }
+
+    private static class MyWorkerThread extends ForkJoinWorkerThread {
+        protected MyWorkerThread(ForkJoinPool pool) {
+            super(pool);
+        }
+    }
+}
+
+6. CompletableFuture: CompletableFuture uses the same executor service as the ForkJoinPool. You can use a custom executor service with a bounded blocking queue to limit the number of tasks that can be submitted to the CompletableFuture. Below is the example for bounded and unbounded implementation.
+
+import java.util.concurrent.*;
+
+//Bounded queue
+public class BoundedCompletableFutureExample {
+    private static final int THREAD_POOL_SIZE = 4;
+    private static final int QUEUE_SIZE = 10;
+    private static final ExecutorService executor = new ThreadPoolExecutor(
+            THREAD_POOL_SIZE, THREAD_POOL_SIZE, 0L, TimeUnit.MILLISECONDS,
+            new ArrayBlockingQueue<>(QUEUE_SIZE), new ThreadPoolExecutor.CallerRunsPolicy());
+
+    public static void main(String[] args) {
+        CompletableFuture<String> future = CompletableFuture.supplyAsync(() -> {
+            // Some long-running operation
+            return "Hello";
+        }, executor).thenApplyAsync(result -> {
+            // Some other long-running operation
+            return result + " World!";
+        }, executor);
+
+        String result = null;
+        try {
+            result = future.get();
+        } catch (InterruptedException | ExecutionException e) {
+            e.printStackTrace();
+        }
+
+        System.out.println(result);
+        executor.shutdown();
+    }
+}
+
+//Unbounded queue
+public class UnboundedCompletableFutureExample {
+    private static final int THREAD_POOL_SIZE = 4;
+    private static final ExecutorService executor = Executors.newFixedThreadPool(THREAD_POOL_SIZE);
+
+    public static void main(String[] args) {
+        CompletableFuture<String> future = CompletableFuture.supplyAsync(() -> {
+            // Some long-running operation
+            return "Hello";
+        }, executor).thenApplyAsync(result -> {
+            // Some other long-running operation
+            return result + " World!";
+        }, executor);
+
+        String result = null;
+        try {
+            result = future.get();
+        } catch (InterruptedException | ExecutionException e) {
+            e.printStackTrace();
+        }
+
+        System.out.println(result);
+        executor.shutdown();
+    }
+}
+
+When to use a bounded queue and when to use an unbounded queue depends on the specific requirements of your application. If memory usage is a concern, a bounded queue can help to limit the amount of memory used by your program. However, if you need to submit an unlimited number of tasks to the executor, an unbounded queue may be a better option.
+
+## frequent_k8s_openshift_problems
+
+What are the Errors you have come across while working on Kubernetes?
+
+Below are Some Known Kuberenets errors:
+
+𝐏𝐨𝐝 𝐏𝐞𝐧𝐝𝐢𝐧𝐠: Pods may remain in the "Pending" state if there are insufficient resources, such as CPU or memory, available on the cluster. Check the resource requests and limits for the pod, and ensure that the node has enough capacity.
+
+𝐂𝐫𝐚𝐬𝐡𝐋𝐨𝐨𝐩𝐁𝐚𝐜𝐤𝐎𝐟𝐟: If a pod repeatedly crashes and enters a "CrashLoopBackOff" state, check the container logs using kubectl logs to identify the issue. Common causes include misconfigured application settings or missing dependencies.
+
+𝐈𝐦𝐚𝐠𝐞𝐏𝐮𝐥𝐥𝐁𝐚𝐜𝐤𝐎𝐟𝐟: This error occurs when Kubernetes is unable to pull the container image specified in the pod's manifest. Ensure that the image name and credentials (if needed) are correctly configured. Also, check if there are any issues with the image repository.
+
+𝐍𝐨𝐝𝐞 𝐍𝐨𝐭𝐑𝐞𝐚𝐝𝐲: Nodes in a cluster may become "NotReady" due to various reasons, such as network problems, resource exhaustion, or system issues. Investigate the node's status using kubectl describe node and resolve any underlying problems.
+
+𝐒𝐞𝐫𝐯𝐢𝐜𝐞 𝐔𝐧𝐚𝐯𝐚𝐢𝐥𝐚𝐛𝐥𝐞: If a service is not accessible, ensure that the service and its associated pods are running. Use kubectl get pods and kubectl get services to check their statuses.
+
+𝐏𝐞𝐫𝐬𝐢𝐬𝐭𝐞𝐧𝐭𝐕𝐨𝐥𝐮𝐦𝐞𝐂𝐥𝐚𝐢𝐦 (𝐏𝐕𝐂) 𝐈𝐬𝐬𝐮𝐞𝐬: Problems with PVCs can lead to pod failures. Check the status of PVCs using kubectl get pvc and make sure they are bound to a PersistentVolume (PV). Also, ensure that the PV is available and in the correct state.
+
+𝐑𝐁𝐀𝐂 𝐀𝐮𝐭𝐡𝐨𝐫𝐢𝐳𝐚𝐭𝐢𝐨𝐧 𝐄𝐫𝐫𝐨𝐫𝐬: If you encounter permission errors, it may be related to Role-Based Access Control (RBAC) settings. Ensure that ServiceAccounts, Roles, and RoleBindings are correctly configured.
+
+𝐍𝐞𝐭𝐰𝐨𝐫𝐤 𝐏𝐨𝐥𝐢𝐜𝐢𝐞𝐬: If you have Network Policies in place, misconfigured policies can lead to network-related issues. Verify that your network policies are correctly defined and applied.
+
+𝐒𝐭𝐨𝐫𝐚𝐠𝐞𝐂𝐥𝐚𝐬𝐬 𝐍𝐨𝐭 𝐅𝐨𝐮𝐧𝐝: When using dynamic volume provisioning, make sure that the appropriate StorageClass exists and is accessible. Ensure that the PVC references the correct StorageClass.
+
+𝐑𝐞𝐬𝐨𝐮𝐫𝐜𝐞 𝐐𝐮𝐨𝐭𝐚𝐬 𝐚𝐧𝐝 𝐋𝐢𝐦𝐢𝐭𝐬: Resource quotas and limits can lead to pods being unable to start or scale. Check the resource limits defined for your namespaces and pods.
+
+𝐈𝐧𝐠𝐫𝐞𝐬𝐬 𝐂𝐨𝐧𝐭𝐫𝐨𝐥𝐥𝐞𝐫 𝐈𝐬𝐬𝐮𝐞𝐬: If you're using Ingress controllers for routing traffic to services, errors can occur due to misconfigured Ingress resources. Review your Ingress definitions and ensure they match your cluster setup.
+
+You can find good websites/articles for understanding and troubleshooting these errors in more detail on the internet.
+
+## leetcode_noob
+
+Competitive Programming:
+
+    Learn CP from Here https://youtube.com/playlist?list=PLauivoElc3ggagradg8MfOZreCMmXMmJ-&si=6yP2Sk6uFhRY9TJr
+
+Dynamic Programming:
+
+    Dp Playlist https://youtu.be/nqowUJzG-iM?si=XhBVV4b4UphEYU13
+    Digit dp Playlist https://youtube.com/playlist?list=PLb3g_Z8nEv1hB69JL9K7KfEyK8iQNj9nX&si=omidkByI2QunkIqW
+    Tree dp Playlist https://youtube.com/playlist?list=PLb3g_Z8nEv1j_BC-fmZWHFe6jmU_zv-8s&si=GSep9Jo9cM6EMtGH
+    Dp with bitmask Playlist https://youtube.com/playlist?list=PLb3g_Z8nEv1icFNrtZqByO1CrWVHLlO5g&si=0WbocKW6u3AX-5kJ
+    Tree Question https://youtube.com/playlist?list=PLb3g_Z8nEv1icFNrtZqByO1CrWVHLlO5g&si=0WbocKW6u3AX-5kJ
+    Must do Dynamic programming Problems Category wise https://youtube.com/playlist?list=PLb3g_Z8nEv1icFNrtZqByO1CrWVHLlO5g&si=0WbocKW6u3AX-5kJ
+
+Graph:
+
+    Graph Playlist https://youtube.com/playlist?list=PL4WwUkr0wZUTcTyJbjTQyrMhzcJqlNTDV&si=PYwdzp_NxGLBZvCP
+    Graph Question https://leetcode.com/discuss/general-discussion/655708/graph-for-beginners-problems-pattern-sample-solutions/
+
+Recursion:
+
+    Recursion part1 Playlist https://youtube.com/playlist?list=PL-Jc9J83PIiFxaBahjslhBD1LiJAV7nKs&si=lmFlfgpTIBV79EfG
+    Recursion part2 Playlist https://youtube.com/playlist?list=PL-Jc9J83PIiHO9SQ6lxGuDsZNt2mkHEn0&si=K0ga5o_bWe7Ea1_8
+
+Bit Manipulation:
+
+    Bit Manipulation part 1 Playlist https://youtube.com/playlist?list=PL8BQKa5-h-7Hi6XlrKQm4zfN8o3nvYNZV&si=3HZtrPWUIKQ7qD3J
+    Bit Manipulation part 2 Playlist https://youtube.com/playlist?list=PL-Jc9J83PIiFJRioti3ZV7QabwoJK6eKe&si=WjiOvX38rTKv1qSO
+    Bit Manipulation My article https://leetcode.com/discuss/interview-question/3695233/all-types-of-patterns-for-bits-manipulations-and-how-to-use-it
+
+Binary Tree:
+
+    Binary Tree Playlist https://youtube.com/playlist?list=PLjhq5EHRYAeLdh0xtn2v7wbQsVc8WAB2e&si=jg3QAWdYQV36pmdq
+    Binary Tree Question https://leetcode.com/discuss/study-guide/1212004/binary-trees-study-guide
+
+Sliding Window:
+
+    Sliding Window Playlist https://leetcode.com/discuss/study-guide/1212004/binary-trees-study-guide
+    Sliding Window Article https://leetcode.com/discuss/study-guide/3722472/sliding-window-technique-a-comprehensive-guide
+
+Binary Search:
+
+    Binary Search Playlist https://youtube.com/playlist?list=PLk_DdB3uhk2BjfrjntSvnH1Ubj8XgJPPY&si=dKQXj89rp1wa5QYx
+    Binary Search Article https://leetcode.com/discuss/study-guide/3726061/binary-search-a-comprehensive-guide
+
+Object-Oriented Programming (OOP):
+
+    OOP Playlist https://leetcode.com/discuss/study-guide/3726061/binary-search-a-comprehensive-guide
+
+JavaScript:
+
+    Namste js part1 Playlist https://youtube.com/playlist?list=PLlasXeu85E9cQ32gLCvAvr9vNaUccPVNP&si=qxx8HCI0SpMH-qwP
+    Namste js part2 Playlist https://youtube.com/playlist?list=PLlasXeu85E9eWOpw9jxHOQyGMRiBZ60aX&si=lfDf6Wal3jW1T2J_
+
+System Design:
+
+    System Design Resources https://leetcode.com/discuss/interview-question/1140451/helpful-list-of-leetcode-posts-on-system-design-at-facebook-google-amazon-uber-microsoft
+
+LeetCode Resources:
+
+    Important and Useful links from all over the LeetCode https://leetcode.com/discuss/general-discussion/665604/important-and-useful-links-from-all-over-the-leetcode
+    System Design Resources https://leetcode.com/discuss/interview-question/1140451/helpful-list-of-leetcode-posts-on-system-design-at-facebook-google-amazon-uber-microsoft
+    List of questions sorted by common patterns https://leetcode.com/discuss/study-guide/448285/List-of-questions-sorted-by-common-patterns
+    All two pointers problems https://leetcode.com/discuss/study-guide/1688903/Solved-all-two-pointers-problems-in-100-days
+    Interview Preparation Guide https://leetcode.com/discuss/study-guide/1098600/TOPICS-WHICH-YOU-CAN'T-SKIP-INTERVIEW-PREPARATION-or-STUDY-PLAN-USING-LEETCODE
+
+
+## linux_command_shortcuts
+
+## Bits pilani bookmarks
+# 🎓 BITS Pilani WILP – Quick Access Links
+
+A curated list of essential portals, tools, and resources for BITS Pilani WILP students (M.Tech AIML 2024–26 Batch).
+
+---
+
+## 📚 Official Portals
+
+- **[Taxila (Academic Portal)](https://taxila-aws.bits-pilani.ac.in/)**  
+  Course registration, marks, attendance, and academic activities.
+
+- **[E-Learn (LMS)](https://elearn.bits-pilani.ac.in/)**  
+  Course materials, lecture slides, and recorded sessions.
+
+- **[Student Services – ID Card & Docs](https://elearn.bits-pilani.ac.in/studentservices/#idCard)**  
+  Download student ID, transcripts, and administrative resources.
+
+---
+
+## 🔐 Authentication & Accounts
+
+- **[OpenAthens Login](https://my.openathens.net/?passiveLogin=false/)**  
+  Single sign-on for digital libraries and research resources.
+
+- **[Gmail (BITS Mail)](https://gmail.com)**  
+  Official BITS email communication.
+
+- **[Microsoft Teams](https://teams.microsoft.com/)**  
+  Live lectures, discussions, and meetings.
+
+---
+
+## 📱 Mobile – Moodle App
+
+- **Android**  
+  [Google Play Store](https://play.google.com/store/apps/details?id=com.moodle.moodlemobile)
+
+- **iOS**  
+  [Apple App Store](https://apps.apple.com/app/moodle/id633359593)
+
+> Enter `https://elearn.bits-pilani.ac.in/` as site address after installing.
+
+---
+
+## 💬 Collaboration & Community
+
+- **[WILP WhatsApp Group](https://chat.whatsapp.com/I3cUzqVZvUiE0VyqUcufXr)**  
+  Batchmate discussions and announcements.
+
+- **[AIML GitHub Repo](https://github.com/naveen407/AIML_MTECH_2024-26_WILP_BITS_LEARNING_BYTES)**  
+  Shared codes, materials, and notes.
+
+---
+
+## 🎥 Orientation Videos
+
+- **[Welcome & Overview](https://youtu.be/VCWZ6RxNU0Y?si=50GgCqEhs8UiNPWU)**  
+  Introduction to BITS Pilani WILP program.
+
+- **[Course Guidance](https://youtu.be/u1foIA5h1qc?si=DvsYcjG2khnEdg6V)**  
+  Course structure and online resources.
+
+---
+
+## 📁 Shared Resources
+
+- **[SharePoint Folder](https://wilpbitspilaniacin0-my.sharepoint.com/:v:/g/personal/vasu_wilp_bits-pilani_ac_in/IQBXGpiRMtbqQKQz3hvKtvJSAey4vccLXboXEN-gytMP59s?e=SLNYzP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)**  
+  Lecture recordings and course files.
+
+---
+
+## 🧭 Quick Tips
+
+- Bookmark these portals for quick access.
+- Use BITS WILP credentials for login.
+- Check Teams/Gmail regularly for updates.
+
+---
+
+_Updated: January 2026_
+## IR Refresher
+
+Interactive field guide for **Information Retrieval** (ZG537): tokenization & Boolean postings → k-grams / edit distance → Heaps’ law & VB compression → cosine / MAP / NDCG → MinHash & PageRank → collaborative filtering & neural RAG.
+
+Open the interactive page: [ir-refresher.html](ir-refresher.html)
+
+Source: [NotebookLM artifact](https://notebooklm.link.google/EeW4osFhB1eq) · grounded in Manning, Raghavan & Schütze, *Introduction to Information Retrieval* (2008), plus L1–L15 / midsem / EC3 material.
+
+Generated on Sat Dec 19 15:47:24 IST 2026

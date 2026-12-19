@@ -1,25 +1,36 @@
-#!/usr/bin/env php
-<?php
+#!/usr/bin/env bash
 
-if (!isset($argv[1])) {
-    echo 'Usage: php generate.php [SUBJECT]' . PHP_EOL;
-    exit(1);
-}
+if [ -z "$1" ]; then
+    echo "Usage: ./generate [SUBJECT]"
+    exit 1
+fi
 
-$argv[0] = '';
-$args = trim(implode(' ', $argv));
-$filename = date('Y-m-d').'_'.str_replace([' ', '`', '*'], ['-', '', ''], strtolower($args)).'.md';
-echo 'Run:' . PHP_EOL . PHP_EOL 
-    . 'vi ' . $filename . PHP_EOL . PHP_EOL 
-    . 'Then run:' . PHP_EOL . PHP_EOL 
-    . './compile && git commit README.md ' . $filename . ' -m"Add ' . date('Y-m-d') . ' ' . $args . '" && git push' . PHP_EOL . PHP_EOL;
+# Join all arguments into a title
+title="$*"
 
-if (file_exists(__DIR__ . '/' . $filename)) {
-    echo PHP_EOL . 'File already exists! Not overwriting.' . PHP_EOL;
-    exit(1);
-}
-file_put_contents(
-    $filename,
-    '## '.$args.PHP_EOL.PHP_EOL
-);
-echo exec('git -C "' . __DIR__ . '" add "' . $filename . '"');
+# Create filename: YYYY-MM-DD_lowercase-hyphenated-title.md
+date_prefix=$(date +%Y-%m-%d)
+# Convert to lowercase, replace spaces with hyphens, remove backticks and asterisks
+slug=$(echo "$title" | tr '[:upper:]' '[:lower:]' | tr ' ' '-' | tr -d '`*')
+filename="${date_prefix}_${slug}.md"
+
+echo "Run:"
+echo ""
+echo "vi $filename"
+echo ""
+echo "Then run:"
+echo ""
+echo "./compile && git commit README.md $filename -m\"Add $date_prefix $title\" && git push"
+echo ""
+
+if [ -f "$filename" ]; then
+    echo ""
+    echo "File already exists! Not overwriting."
+    exit 1
+fi
+
+# Create the file with the title header
+echo -e "## $title\n" > "$filename"
+
+# Stage the file in git
+git -C "$(dirname "$0")" add "$filename"

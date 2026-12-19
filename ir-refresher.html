@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Inside the Retrieval Engine: An Interactive Field Guide to Information Retrieval</title>
+  <style>
+    :root {
+      --bg: #f8f7f4;
+      --surface: #ffffff;
+      --surface-alt: #f1efe9;
+      --text: #1c1917;
+      --muted: #57534e;
+      --border: #e5e0d8;
+      --accent: #1d4ed8;
+      --accent-dark: #1e3a8a;
+      --accent-soft: #eff6ff;
+      --amber: #b45309;
+      --amber-soft: #fef3c7;
+      --green: #15803d;
+      --green-soft: #dcfce7;
+      --radius: 10px;
+    }
+
+    * { box-sizing: border-box; }
+
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    .container {
+      max-width: 1060px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    header.hero {
+      background: #182230;
+      color: #f8fafc;
+      padding: 48px 0 40px;
+      border-bottom: 4px solid var(--amber);
+    }
+
+    .eyebrow {
+      font-size: 0.78rem;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #cbd5e1;
+      margin-bottom: 10px;
+    }
+
+    h1 {
+      font-size: clamp(1.75rem, 3.5vw, 2.5rem);
+      line-height: 1.2;
+      margin: 0 0 14px;
+    }
+
+    .lead {
+      font-size: 1.05rem;
+      color: #e2e8f0;
+      max-width: 820px;
+      margin: 0 0 28px;
+    }
+
+    .stats-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+      gap: 14px;
+    }
+
+    .stat-card {
+      background: rgba(255, 255, 255, 0.08);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      border-radius: var(--radius);
+      padding: 14px 16px;
+    }
+
+    .stat-card .label {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: #94a3b8;
+    }
+
+    .stat-card .value {
+      font-size: 1.45rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin: 2px 0;
+    }
+
+    .stat-card .desc {
+      font-size: 0.8rem;
+      color: #cbd5e1;
+    }
+
+    nav.section-nav {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 10px 0;
+    }
+
+    nav.section-nav .nav-inner {
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+
+    nav.section-nav a {
+      text-decoration: none;
+      color: var(--muted);
+      font-size: 0.85rem;
+      font-weight: 600;
+      padding: 6px 12px;
+      border-radius: 999px;
+      transition: background 0.15s, color 0.15s;
+    }
+
+    nav.section-nav a:hover {
+      background: var(--accent-soft);
+      color: var(--accent);
+    }
+
+    section.module {
+      padding: 40px 0;
+      border-bottom: 1px solid var(--border);
+    }
+
+    .section-tag {
+      font-size: 0.78rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 6px;
+    }
+
+    h2 {
+      font-size: 1.55rem;
+      margin: 0 0 10px;
+      line-height: 1.3;
+    }
+
+    h3 {
+      font-size: 1.15rem;
+      margin: 24px 0 8px;
+    }
+
+    p {
+      margin: 0 0 14px;
+    }
+
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px;
+      margin: 18px 0;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+      margin: 14px 0;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.92rem;
+    }
+
+    th, td {
+      border: 1px solid var(--border);
+      padding: 9px 12px;
+      text-align: left;
+    }
+
+    th {
+      background: var(--surface-alt);
+      font-weight: 600;
+    }
+
+    .highlight {
+      background: var(--amber-soft);
+      font-weight: 600;
+    }
+
+    .btn-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin: 10px 0 14px;
+    }
+
+    button {
+      cursor: pointer;
+      border: 1px solid var(--border);
+      background: var(--surface-alt);
+      color: var(--text);
+      padding: 7px 13px;
+      border-radius: 6px;
+      font-size: 0.85rem;
+      font-weight: 600;
+    }
+
+    button:hover, button.active {
+      background: var(--accent);
+      color: #ffffff;
+      border-color: var(--accent);
+    }
+
+    input[type="text"], input[type="range"] {
+      font-size: 0.92rem;
+      padding: 7px 10px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+    }
+
+    input[type="text"] {
+      width: 100%;
+      max-width: 340px;
+    }
+
+    .callout {
+      background: var(--surface-alt);
+      border-left: 4px solid var(--accent);
+      padding: 12px 16px;
+      border-radius: 0 var(--radius) var(--radius) 0;
+      margin: 14px 0;
+      font-size: 0.92rem;
+    }
+
+    .mono {
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.88rem;
+    }
+
+    .output-box {
+      background: #1e293b;
+      color: #f1f5f9;
+      padding: 12px 14px;
+      border-radius: 6px;
+      font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 0.86rem;
+      margin-top: 10px;
+      overflow-x: auto;
+    }
+
+    .grid-2 {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+    }
+
+    footer {
+      padding: 28px 0 40px;
+      color: var(--muted);
+      font-size: 0.86rem;
+    }
+  </style>
+</head>
+<body>
+  <header class="hero">
+    <div class="container">
+      <div class="eyebrow">Dossier · Information Retrieval Systems · End-to-End Architecture &amp; Interactive Field Guide</div>
+      <h1>Inside the Retrieval Engine: How Search Turns Ambiguous Words into Ranked Evidence</h1>
+      <p class="lead">Unlike database queries where a single erroneous token causes failure, Information Retrieval embraces messy human language—progressing from Boolean postings and tolerant typo repair to gap-compressed indexes, cosine geometry, MinHash deduplication, and neural RAG.</p>
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="label">Reuters RCV1 Collection</div>
+          <div class="value">800,000</div>
+          <div class="desc">Documents averaging 200 tokens (~400,000 word types, 100M postings)</div>
+        </div>
+        <div class="stat-card">
+          <div class="label">Compression Savings</div>
+          <div class="value">−42%</div>
+          <div class="desc">Non-positional postings drop from 109.97M to 63.81M via filtering &amp; stemming</div>
+        </div>
+        <div class="stat-card">
+          <div class="label">Near-Duplicate Sketch</div>
+          <div class="value">200 dims</div>
+          <div class="desc">Random min-wise permutations approximate set Jaccard at web scale</div>
+        </div>
+        <div class="stat-card">
+          <div class="label">Utility Matrix Scale</div>
+          <div class="value">500K+</div>
+          <div class="desc">Users across 17K+ movies in collaborative recommendation</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <nav class="section-nav">
+    <div class="container nav-inner">
+      <a href="#s1">01 Tokenization &amp; Boolean</a>
+      <a href="#s2">02 2-Grams &amp; Edit Distance</a>
+      <a href="#s3">03 Laws &amp; VB Compression</a>
+      <a href="#s4">04 Cosine, MAP &amp; NDCG</a>
+      <a href="#s5">05 Shingles, HAC &amp; Links</a>
+      <a href="#s6">06 CF &amp; Neural RAG</a>
+    </div>
+  </nav>
+
+  <main class="container">
+    <!-- SECTION 1 -->
+    <section id="s1" class="module">
+      <div class="section-tag">01 · L1 · L2 · L3 · L7 — Lexical Foundations &amp; Postings Intersection</div>
+      <h2>Why exact database matching breaks on natural language—and how postings lists optimize it</h2>
+      <p>Data retrieval demands strict schemas and fails on a single error; Information Retrieval begins by slicing unstructured prose into normalized tokens and intersecting inverted lists in ascending frequency order.</p>
+      <p>Consider the sentence: <em>“She was young the way an actual young person is young.”</em> A tokenizer counts <strong>11 tokens</strong>, collapses repeated occurrences into <strong>9 distinct types</strong>, and—after stopword removal and normalization—indexes only <strong>5 terms</strong>. Real collections amplify that ambiguity across apostrophes (<em>Cooper’s</em> vs. <em>Coopers</em>), hyphens (<em>full-text</em> vs. <em>fulltext</em>), diacritics (<em>résumé</em>), unspaced CJK scripts, and 40-letter German compounds such as <em>Lebensversicherungsgesellschaftsangestellter</em>.</p>
+      <p>Even when tokens match literally, lexical overlap does not guarantee satisfaction. A user with an <em>information need</em> about wine and heart health types <span class="mono">red wine white wine heart attack</span>, yet a document arguing that <em>“at the heart of his speech was an attack on the wine industry lobby”</em> scores every query keyword while remaining completely irrelevant.</p>
+
+      <div class="card">
+        <h3>Data Retrieval vs. Information Retrieval</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Dimension</th><th>Data Retrieval</th><th>Information Retrieval</th></tr></thead>
+            <tbody>
+              <tr><td>Semantics</td><td>Well-defined schema</td><td>Loose natural language</td></tr>
+              <tr><td>Error Tolerance</td><td>Single error = failure</td><td>Small errors tolerated</td></tr>
+              <tr><td>Matching</td><td>Exact boolean condition</td><td>Ranked relevance to need</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Interactive Boolean Bitwise Matrix (Shakespeare L2)</h3>
+        <div class="btn-row">
+          <button class="active" onclick="setBoolQuery(0, this)">Brutus AND Caesar AND NOT Calpurnia</button>
+          <button onclick="setBoolQuery(1, this)">Brutus AND Caesar AND Calpurnia</button>
+          <button onclick="setBoolQuery(2, this)">Calpurnia AND (Brutus OR Caesar)</button>
+        </div>
+        <div class="table-wrap">
+          <table id="bool-table">
+            <thead>
+              <tr><th>Term</th><th>Antony &amp; Cleo</th><th>Julius Caesar</th><th>The Tempest</th><th>Hamlet</th><th>Othello</th><th>Macbeth</th></tr>
+            </thead>
+            <tbody>
+              <tr><td>Brutus</td><td>1</td><td>1</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+              <tr><td>Caesar</td><td>1</td><td>1</td><td>0</td><td>1</td><td>1</td><td>1</td></tr>
+              <tr><td>Calpurnia</td><td>0</td><td>1</td><td>0</td><td>0</td><td>0</td><td>0</td></tr>
+              <tr class="highlight" id="bool-result-row"><td>Result</td><td>1</td><td>0</td><td>0</td><td>1</td><td>0</td><td>0</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="output-box" id="bool-output">110100 AND 110111 AND NOT 010000 = 100100 → Matched: Antony &amp; Cleo, Hamlet</div>
+      </div>
+    </section>
+
+    <!-- SECTION 2 -->
+    <section id="s2" class="module">
+      <div class="section-tag">02 · L4 · EC3 Q1 · Midsem Revision — Tolerant Spelling Correction</div>
+      <h2>K-gram overlap nominates spelling candidates; Levenshtein edit distance settles the ties</h2>
+      <p>When a clinician types <strong>“vacine”</strong> into a medical dictionary, boundary 2-grams filter the vocabulary in milliseconds—yet ignoring character order creates blind spots that only dynamic programming can resolve.</p>
+
+      <div class="card">
+        <h3>Medical Dictionary 2-Gram &amp; Jaccard Ranker (EC3 Q1)</h3>
+        <p>Query boundary 2-grams (7 unique) for <span class="mono">vacine</span>: <span class="mono">$v va ac ci in ne e$</span></p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>Rank</th><th>Dictionary Term</th><th>|A ∩ B|</th><th>|A ∪ B|</th><th>Jaccard</th><th>Edit Dist.</th></tr></thead>
+            <tbody>
+              <tr class="highlight"><td>1</td><td>vaccine</td><td>7</td><td>8</td><td>0.875</td><td>1</td></tr>
+              <tr><td>2</td><td>vaccines</td><td>6</td><td>10</td><td>0.600</td><td>2</td></tr>
+              <tr><td>3</td><td>vaccinate</td><td>6</td><td>11</td><td>0.545</td><td>3</td></tr>
+              <tr><td>4</td><td>vaccination</td><td>5</td><td>14</td><td>0.357</td><td>6</td></tr>
+              <tr><td>5</td><td>vascular</td><td>2</td><td>14</td><td>0.143</td><td>5</td></tr>
+              <tr><td>6</td><td>variation</td><td>2</td><td>15</td><td>0.133</td><td>6</td></tr>
+              <tr><td>7</td><td>validation</td><td>2</td><td>16</td><td>0.125</td><td>7</td></tr>
+              <tr><td>8</td><td>viral</td><td>1</td><td>12</td><td>0.083</td><td>5</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="callout"><strong>Limitation of relying only on k-gram overlap:</strong> A 2-gram index treats bigrams as an <em>unordered set</em>, ignoring character repetition, global sequence order, and transposition cost. Two words with very different lengths or scrambled interior letters can share high bigram overlap while requiring more edits than a slightly longer true match.</div>
+      </div>
+
+      <div class="card">
+        <h3>Levenshtein Edit Distance Example (Midsem: APFEL → POEMS)</h3>
+        <p>Dynamic programming matrix <span class="mono">m[i, j]</span> yields <strong>Edit Distance = 4</strong> (2 match, 2 sub, 1 ins, 1 del).</p>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th></th><th>ε</th><th>P</th><th>O</th><th>E</th><th>M</th><th>S</th></tr></thead>
+            <tbody>
+              <tr><th>ε</th><td class="highlight">0</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+              <tr><th>A</th><td class="highlight">1</td><td>1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+              <tr><th>P</th><td>2</td><td class="highlight">1</td><td>2</td><td>3</td><td>4</td><td>5</td></tr>
+              <tr><th>F</th><td>3</td><td>2</td><td class="highlight">2</td><td>3</td><td>4</td><td>5</td></tr>
+              <tr><th>E</th><td>4</td><td>3</td><td>3</td><td class="highlight">2</td><td class="highlight">3</td><td>4</td></tr>
+              <tr><th>L</th><td>5</td><td>4</td><td>4</td><td>3</td><td>3</td><td class="highlight">4</td></tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3 -->
+    <section id="s3" class="module">
+      <div class="section-tag">03 · L5 · Midsem Revision — Collection Laws &amp; Index Compression</div>
+      <h2>Linguistic filtering halves the index before Variable-Byte coding packs the gaps</h2>
+      <p>In Reuters RCV1, removing numbers, folding case, dropping stopwords, and stemming cuts positional postings by 52%—while storing docID gaps instead of raw IDs shrinks large postings lists into compact 7-bit payloads.</p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>Heaps’ Law Vocabulary Estimator</h3>
+          <p class="mono">M = k · T<sup>b</sup></p>
+          <p><strong>k:</strong> <span id="k-val">44</span></p>
+          <input type="range" id="k-slider" min="30" max="100" value="44" oninput="updateHeaps()" style="width:100%" />
+          <p><strong>b:</strong> <span id="b-val">0.49</span></p>
+          <input type="range" id="b-slider" min="0.40" max="0.60" step="0.01" value="0.49" oninput="updateHeaps()" style="width:100%" />
+          <p><strong>Tokens T (millions):</strong> <span id="t-val">160</span>M</p>
+          <input type="range" id="t-slider" min="10" max="500" value="160" oninput="updateHeaps()" style="width:100%" />
+          <div class="output-box" id="heaps-output">M = 44 × (160,000,000)^0.49 ≈ 460,756 distinct vocabulary terms</div>
+        </div>
+
+        <div class="card">
+          <h3>Variable-Byte (VB) Gap Codec</h3>
+          <p>1st bit = continuation stop flag (1 = final byte); 7 bits = payload.</p>
+          <label for="vb-input"><strong>8-bit VB Stream:</strong></label>
+          <input type="text" id="vb-input" value="10001001 00000011 10000010 11111110" oninput="decodeVB()" />
+          <div class="output-box" id="vb-output">Decoded Gaps: [9, 386, 126] → Posting List (docIDs): [9, 395, 521]</div>
+          <div class="callout"><strong>2-Byte Capacity Bound (Midsem Q):</strong> In 2 bytes (16 bits), 2 bits serve as continuation flags, leaving 14 payload bits. Largest gap = 2<sup>14</sup> − 1 = <strong>16,383</strong> (<span class="mono">01111111 11111111</span>).</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4 -->
+    <section id="s4" class="module">
+      <div class="section-tag">04 · L6 · L7 — Vector Space Scoring &amp; Ranked Evaluation</div>
+      <h2>Cosine geometry turns frequency counts into rankings—and MAP &amp; NDCG measure top-heavy quality</h2>
+      <p>A document is a point in high-dimensional term space where angle trumps raw length; once ranked, binary Mean Average Precision (MAP) and graded NDCG reward putting the strongest matches first.</p>
+
+      <div class="grid-2">
+        <div class="card">
+          <h3>2D Vector Space Cosine Explorer (lnc.ltn)</h3>
+          <p>Example axes: <em>“car”</em> and <em>“insurance”</em> (L6)</p>
+          <ul>
+            <li>Doc vector: <span class="mono">(0.78, 0.63)</span> (TF car=4, insurance=2)</li>
+            <li>Query vector: <span class="mono">(0.52, 0.85)</span> (TF car=1, insurance=2)</li>
+            <li><strong>cos(θ) = 0.9424</strong> | Vector Angle <strong>θ = 19.5°</strong></li>
+          </ul>
+        </div>
+        <div class="card">
+          <h3>MAP &amp; NDCG Summary (L7)</h3>
+          <ul>
+            <li><strong>Query 1 Binary Relevance:</strong> Relevant at ranks 1, 3, 6, 8, 9 → <strong>AP = 0.644</strong></li>
+            <li><strong>Query 2 AP:</strong> 0.267 → <strong>MAP = 0.456</strong></li>
+            <li><strong>NDCG (r ∈ {0, 1, 2}):</strong> Order [d3 (2), d2 (1), d4 (2), d1 (0)] gives DCG = 4.2619 / Ideal DCG = 4.6309 → <strong>NDCG = 0.9203</strong></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5 -->
+    <section id="s5" class="module">
+      <div class="section-tag">05 · L9 · L10 · L11 · L12 · EC3 Q2 — Web Scale, Shingles &amp; Authority</div>
+      <h2>MinHash sketches catch republished news at web scale, while clusters &amp; PageRank organize the graph</h2>
+      <p>Comparing billions of news shingles directly is intractable; compressing each document into 200 random permutation minima preserves Jaccard similarity—complemented by hierarchical clustering and link-matrix power iteration.</p>
+
+      <div class="card">
+        <h3>Word Shingles &amp; MinHash Sketch Estimator (EC3 Q2 &amp; L11)</h3>
+        <ul>
+          <li><strong>Wire Story A:</strong> <em>central bank raises key lending rate by quarter point today</em></li>
+          <li><strong>Wire Story B:</strong> <em>the central bank raises key lending rate by quarter point</em></li>
+          <li><strong>Exact Jaccard (k=3 words):</strong> |I| / |U| = 7 / 9 = <strong>0.778</strong></li>
+          <li><strong>MinHash Sketch (n=200):</strong> Match = 156 / 200 = <strong>0.780</strong></li>
+        </ul>
+      </div>
+
+      <div class="callout"><strong>Classification &amp; Link Analysis Rules of Thumb:</strong>
+        <strong>Naive Bayes (L9)</strong> learns class priors <em>P(c<sub>j</sub>)</em> and word likelihoods <em>P(t | c<sub>j</sub>)</em>; <strong>k-NN</strong> assigns the majority label among the <em>k</em> nearest training documents. <strong>PageRank (L12)</strong> iterates the row-normalized link matrix until the principal eigenvector stabilizes.
+      </div>
+    </section>
+
+    <!-- SECTION 6 -->
+    <section id="s6" class="module">
+      <div class="section-tag">06 · L13 · L14 · L15 — Collaborative Filtering &amp; Neural RAG</div>
+      <h2>Closing the semantic gap with user-based filtering and Retrieval-Augmented Generation</h2>
+      <p>When users have no query to type—or when synonyms and polysemy break keyword matching—recommendation matrices and dense neural retrieval step in.</p>
+
+      <div class="card">
+        <h3>Mean-Centered Collaborative Filtering Matrix (L13)</h3>
+        <div class="table-wrap">
+          <table>
+            <thead><tr><th>User</th><th>HP1</th><th>HP2</th><th>HP3</th><th>TW</th><th>SW1</th><th>SW2</th><th>SW3</th></tr></thead>
+            <tbody>
+              <tr><td>Anita (A)</td><td>4</td><td class="highlight">?</td><td>—</td><td>5</td><td>1</td><td>—</td><td>—</td></tr>
+              <tr><td>Beyonce (B)</td><td>5</td><td>5</td><td>4</td><td>—</td><td>—</td><td>—</td><td>—</td></tr>
+              <tr><td>Calvin (C)</td><td>—</td><td>—</td><td>—</td><td>2</td><td>4</td><td>5</td><td>—</td></tr>
+              <tr><td>David (D)</td><td>—</td><td>3</td><td>—</td><td>—</td><td>—</td><td>—</td><td>3</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p><strong>Sim(A, B) = +1.00</strong> · Sim(A, C) = −0.72 → <strong>Predicted Rating(A, HP2) = 5.0</strong></p>
+        <p>Key failure modes: <strong>User Cold-Start</strong> and <strong>Sparsity</strong>.</p>
+      </div>
+
+      <div class="card">
+        <h3>Traditional Lexical IR vs. Neural RAG (L14 · L15)</h3>
+        <p><strong>Query:</strong> "clinical trial on myocardial infarction" | <strong>Passage:</strong> "Long-term outcomes after acute heart attack"</p>
+        <ul>
+          <li><strong>Lexical IR:</strong> FAILS — zero overlapping stem tokens between “myocardial infarction” and “heart attack”.</li>
+          <li><strong>Neural RAG:</strong> RETRIEVED — dense bi-encoder embeds both phrases into neighboring vectors; LLM grounds answer in retrieved trial.</li>
+          <li><strong>Pipeline:</strong> User Query → Dense Embed → Vector Index → Top-k Context → Prompt + Docs → LLM Grounding → Answer.</li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container">
+    <strong>Sources &amp; Grounding:</strong> Grounded in the ZG537 Information Retrieval lecture sequence (L1–L15), Midsem Revision exercises, EC3 Examination problems, and C. D. Manning, P. Raghavan, and H. Schütze, <em>Introduction to Information Retrieval</em> (Cambridge University Press, 2008).
+  </footer>
+
+  <script>
+    const boolQueries = [
+      { result: [1, 0, 0, 1, 0, 0], text: "110100 AND 110111 AND NOT 010000 = 100100 → Matched: Antony & Cleo, Hamlet" },
+      { result: [0, 1, 0, 0, 0, 0], text: "110100 AND 110111 AND 010000 = 010000 → Matched: Julius Caesar" },
+      { result: [0, 1, 0, 0, 0, 0], text: "010000 AND (110100 OR 110111) = 010000 → Matched: Julius Caesar" }
+    ];
+
+    function setBoolQuery(idx, btn) {
+      document.querySelectorAll('.btn-row button').forEach(b => b.classList.remove('active'));
+      btn.classList.add('active');
+      const row = document.getElementById('bool-result-row');
+      const data = boolQueries[idx];
+      row.innerHTML = '<td>Result</td>' + data.result.map(v => `<td>${v}</td>`).join('');
+      document.getElementById('bool-output').textContent = data.text;
+    }
+
+    function updateHeaps() {
+      const k = parseFloat(document.getElementById('k-slider').value);
+      const b = parseFloat(document.getElementById('b-slider').value);
+      const tM = parseFloat(document.getElementById('t-slider').value);
+      document.getElementById('k-val').textContent = k;
+      document.getElementById('b-val').textContent = b.toFixed(2);
+      document.getElementById('t-val').textContent = tM;
+      const m = Math.round(k * Math.pow(tM * 1e6, b));
+      document.getElementById('heaps-output').textContent = `M = ${k} × (${(tM * 1e6).toLocaleString()})^${b.toFixed(2)} ≈ ${m.toLocaleString()} distinct vocabulary terms`;
+    }
+
+    function decodeVB() {
+      const raw = document.getElementById('vb-input').value.trim();
+      const tokens = raw.split(/\s+/).filter(t => /^[01]{8}$/.test(t));
+      let gaps = [];
+      let n = 0;
+      for (const byte of tokens) {
+        const stop = byte[0] === '1';
+        const val = parseInt(byte.slice(1), 2);
+        n = 128 * n + val;
+        if (stop) {
+          gaps.push(n);
+          n = 0;
+        }
+      }
+      let docIDs = [];
+      let acc = 0;
+      for (const g of gaps) {
+        acc += g;
+        docIDs.push(acc);
+      }
+      document.getElementById('vb-output').textContent = `Decoded Gaps: [${gaps.join(', ')}] → Posting List (docIDs): [${docIDs.join(', ')}]`;
+    }
+  </script>
+</body>
+</html>

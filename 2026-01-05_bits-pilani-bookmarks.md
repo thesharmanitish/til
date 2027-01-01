@@ -43,14 +43,6 @@ A curated list of essential portals, tools, and resources for BITS Pilani WILP s
 
 ---
 
-## 💬 Collaboration & Community
-
-- **[WILP WhatsApp Group](https://chat.whatsapp.com/I3cUzqVZvUiE0VyqUcufXr)**  
-  Batchmate discussions and announcements.
-
-- **[AIML GitHub Repo](https://github.com/naveen407/AIML_MTECH_2024-26_WILP_BITS_LEARNING_BYTES)**  
-  Shared codes, materials, and notes.
-
 ---
 
 ## 🎥 Orientation Videos
@@ -62,11 +54,6 @@ A curated list of essential portals, tools, and resources for BITS Pilani WILP s
   Course structure and online resources.
 
 ---
-
-## 📁 Shared Resources
-
-- **[SharePoint Folder](https://wilpbitspilaniacin0-my.sharepoint.com/:v:/g/personal/vasu_wilp_bits-pilani_ac_in/IQBXGpiRMtbqQKQz3hvKtvJSAey4vccLXboXEN-gytMP59s?e=SLNYzP&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)**  
-  Lecture recordings and course files.
 
 ---
 
